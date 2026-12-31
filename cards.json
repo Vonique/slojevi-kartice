@@ -11,7 +11,15 @@
     "propisi",
     "2026"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta je EU 2026. uradila s rokovima za visokorizične AI sisteme?",
+    "a": [
+     "Odložila ih je za 2027. i 2028.",
+     "Ukinula ih je u potpunosti",
+     "Pomerila ih je na raniji datum"
+    ]
+   }
   },
   "ai-cellgemma": {
    "topic": "ai",
@@ -24,7 +32,15 @@
     "otvoreni modeli",
     "2026"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Čemu služi model CellGemma?",
+    "a": [
+     "Predviđa kako ćelije reaguju na terapiju",
+     "Crta trodimenzionalne modele organa",
+     "Piše izveštaje za lekare"
+    ]
+   }
   },
   "ai-gemini": {
    "topic": "ai",
@@ -37,7 +53,15 @@
     "modeli",
     "2026"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Kako čitati Guglove opise kvaliteta sopstvenih modela?",
+    "a": [
+     "Kao reklamu, dok ne stignu nezavisni testovi",
+     "Kao rezultat nezavisne provere",
+     "Kao pravno obavezujuću garanciju"
+    ]
+   }
   },
   "ai-hipoteze": {
    "topic": "ai",
@@ -49,7 +73,15 @@
     "istraživanje ruda",
     "Bajes"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Po Kersu, kakva je bušotina najkorisnija?",
+    "a": [
+     "Ona koja može da pokaže da grešiš",
+     "Ona najbliža poznatom ležištu",
+     "Ona koju predloži najviše modela"
+    ]
+   }
   },
   "ai-kina-zakon": {
    "topic": "ai",
@@ -62,7 +94,15 @@
     "propisi",
     "2026"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Dokle je kineski zakon o AI stigao krajem 2026?",
+    "a": [
+     "Do prvog čitanja nacrta",
+     "Do pune primene",
+     "Do odbijanja u parlamentu"
+    ]
+   }
   },
   "ai-mistral-vibe": {
    "topic": "ai",
@@ -75,7 +115,15 @@
     "AI agenti",
     "2026"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Kakva prava treba dati AI agentu kome poveravaš ključeve?",
+    "a": [
+     "Najmanja moguća, uz kratak rok važenja",
+     "Trajna, da se posao ne prekida",
+     "Ista kakva imaš i ti"
+    ]
+   }
   },
   "ai-otkrica": {
    "topic": "ai",
@@ -87,7 +135,15 @@
     "istraživanje ruda",
     "skepsa"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Zašto uspeh AI u traženju ruda treba uzeti s rezervom?",
+    "a": [
+     "Mnoga otkrića su u već poznatim oblastima",
+     "AI ne ume da čita geološke karte",
+     "Rezultati bušenja su uvek tajni"
+    ]
+   }
   },
   "ai-suncatcher": {
    "topic": "ai",
@@ -100,7 +156,15 @@
     "čipovi",
     "2026"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta Gugl ispituje projektom Suncatcher?",
+    "a": [
+     "Da li AI čipovi mogu da rade u svemiru",
+     "Da li AI može da predvidi solarne oluje",
+     "Da li paneli mogu da napajaju telefone"
+    ]
+   }
   },
   "ast-andromeda": {
    "topic": "astrofizika",
@@ -112,7 +176,15 @@
     "posmatranje neba"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+   "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+   "quiz": {
+    "q": "Koliko je stara svetlost Andromede koju vidiš golim okom?",
+    "a": [
+     "Oko 2,5 miliona godina",
+     "Oko 2.500 godina",
+     "Oko 2,5 milijardi godina"
+    ]
+   }
   },
   "ast-foton": {
    "topic": "astrofizika",
@@ -124,7 +196,15 @@
     "svetlost"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Radiative_zone"
+   "url": "https://en.wikipedia.org/wiki/Radiative_zone",
+   "quiz": {
+    "q": "Zašto energiji treba toliko dugo da iz jezgra Sunca stigne do površine?",
+    "a": [
+     "Zračenje se stalno upija i ponovo odašilje",
+     "Svetlost se u Suncu kreće kružno",
+     "Površina je pušta samo tokom erupcija"
+    ]
+   }
   },
   "ast-gvozdje": {
    "topic": "astrofizika",
@@ -136,7 +216,15 @@
     "elementi"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis"
+   "url": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis",
+   "quiz": {
+    "q": "Odakle gvožđe u tvojoj krvi?",
+    "a": [
+     "Iz zvezda koje su eksplodirale pre Sunca",
+     "Iz jezgra današnjeg Sunca",
+     "Iz prvih minuta posle Velikog praska"
+    ]
+   }
   },
   "ast-neutronska": {
    "topic": "astrofizika",
@@ -148,7 +236,15 @@
     "pulsari"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Neutron_star"
+   "url": "https://en.wikipedia.org/wiki/Neutron_star",
+   "quiz": {
+    "q": "Koliki je prečnik neutronske zvezde?",
+    "a": [
+     "Dvadesetak kilometara",
+     "Približno kao Zemljin",
+     "Približno kao Sunčev"
+    ]
+   }
   },
   "ast-pejn": {
    "topic": "astrofizika",
@@ -161,7 +257,15 @@
     "zvezde",
     "istorija nauke"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta je Sesilija Pejn otkrila iz spektara zvezda?",
+    "a": [
+     "Da su uglavnom od vodonika i helijuma",
+     "Da su sastavom slične Zemlji",
+     "Da su uglavnom od gvožđa"
+    ]
+   }
   },
   "ast-talasi": {
    "topic": "astrofizika",
@@ -173,7 +277,15 @@
     "crne rupe"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+   "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+   "quiz": {
+    "q": "Šta je LIGO osetio 2015. godine?",
+    "a": [
+     "Gravitacione talase od sudara crnih rupa",
+     "Radio-signal s druge planete",
+     "Svetlost najstarije galaksije"
+    ]
+   }
   },
   "ast-vera-rubin": {
    "topic": "astrofizika",
@@ -185,7 +297,15 @@
     "tamna materija",
     "galaksije"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta je bilo neobično u kretanju gasa na rubu Andromede?",
+    "a": [
+     "Brzina ne opada s udaljenošću",
+     "Gas se uopšte ne kreće",
+     "Gas se kreće suprotno od zvezda"
+    ]
+   }
   },
   "ast-zracenje": {
    "topic": "astrofizika",
@@ -197,7 +317,15 @@
     "slučajna otkrića"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
+   "url": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation",
+   "quiz": {
+    "q": "Šta je bio uporni šum u anteni Penzijasa i Vilsona?",
+    "a": [
+     "Najstarija svetlost u svemiru",
+     "Smetnja iz obližnjeg grada",
+     "Kvar koji su napravili golubovi"
+    ]
+   }
   },
   "fil-epiktet": {
    "topic": "filozofija",
@@ -209,7 +337,15 @@
     "svakodnevica"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus"
+   "url": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus",
+   "quiz": {
+    "q": "Šta po Epiktetu zaista zavisi od nas?",
+    "a": [
+     "Naši sudovi i postupci",
+     "Tuđe mišljenje o nama",
+     "Ishod onoga što radimo"
+    ]
+   }
   },
   "fil-hjum": {
    "topic": "filozofija",
@@ -221,7 +357,15 @@
     "argumenti"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Is–ought_problem"
+   "url": "https://en.wikipedia.org/wiki/Is–ought_problem",
+   "quiz": {
+    "q": "Šta nedostaje u zaključku „to je prirodno, dakle tako treba“?",
+    "a": [
+     "Vrednost koja povezuje činjenicu i preporuku",
+     "Tačan podatak o prirodi",
+     "Mišljenje većine"
+    ]
+   }
   },
   "fil-lebdeci-covek": {
    "topic": "filozofija",
@@ -234,7 +378,15 @@
     "misaoni eksperiment",
     "islamska filozofija"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta Ibn Sina zaključuje iz primera lebdećeg čoveka?",
+    "a": [
+     "Da sopstvo nije isto što i telo",
+     "Da bez čula nema svesti",
+     "Da je spoljašnji svet privid"
+    ]
+   }
   },
   "fil-molino": {
    "topic": "filozofija",
@@ -247,7 +399,15 @@
     "Molino",
     "iskustvo"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta su ljudi kojima je vraćen vid mogli odmah posle operacije?",
+    "a": [
+     "Nisu umeli da povežu viđeno s opipanim",
+     "Odmah su pogledom prepoznali kocku",
+     "Prepoznavali su samo boje"
+    ]
+   }
   },
   "fil-nozik": {
    "topic": "filozofija",
@@ -259,7 +419,15 @@
     "misaoni eksperiment"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Experience_machine"
+   "url": "https://en.wikipedia.org/wiki/Experience_machine",
+   "quiz": {
+    "q": "Šta otkriva oklevanje pred Nozikovom mašinom za iskustva?",
+    "a": [
+     "Da nam nije važan samo osećaj",
+     "Da se plašimo tehnologije",
+     "Da ne umemo da zamislimo sreću"
+    ]
+   }
   },
   "fil-pecina": {
    "topic": "filozofija",
@@ -271,7 +439,15 @@
     "Platon"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave"
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+   "quiz": {
+    "q": "Šta se desi kad se Platonov zatvorenik vrati u pećinu?",
+    "a": [
+     "Ne snalazi se u mraku i ismevaju ga",
+     "Oslobodi sve ostale zatvorenike",
+     "Zaboravi šta je video napolju"
+    ]
+   }
   },
   "fil-rols": {
    "topic": "filozofija",
@@ -283,7 +459,15 @@
     "odlučivanje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Original_position"
+   "url": "https://en.wikipedia.org/wiki/Original_position",
+   "quiz": {
+    "q": "Šta je Rolsov „veo neznanja“?",
+    "a": [
+     "Biranje pravila bez znanja o svom položaju",
+     "Skrivanje zakona od građana",
+     "Odluka da se ne glasa"
+    ]
+   }
   },
   "fil-tezej": {
    "topic": "filozofija",
@@ -295,7 +479,15 @@
     "misaoni eksperiment"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+   "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+   "quiz": {
+    "q": "Koji je zaplet Hobs dodao priči o Tezejevom brodu?",
+    "a": [
+     "Od starih dasaka neko sastavi drugi brod",
+     "Brod potone pre nego što je popravljen",
+     "Posada zameni kapetana"
+    ]
+   }
   },
   "film-ajkula": {
    "topic": "filmovi",
@@ -307,7 +499,15 @@
     "ograničenja"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Jaws_(film)"
+   "url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+   "quiz": {
+    "q": "Zašto se ajkula u Spilbergovom filmu tako retko vidi?",
+    "a": [
+     "Mehanička ajkula se stalno kvarila",
+     "Cenzura je tražila manje nasilja",
+     "Scenario je bio pisan bez ajkule"
+    ]
+   }
   },
   "film-dvanaest": {
    "topic": "filmovi",
@@ -319,7 +519,15 @@
     "kritičko mišljenje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/12_Angry_Men"
+   "url": "https://en.wikipedia.org/wiki/12_Angry_Men",
+   "quiz": {
+    "q": "Kako Lumet postiže da soba deluje sve manja?",
+    "a": [
+     "Dužim objektivima i nižom kamerom",
+     "Pomeranjem zidova između scena",
+     "Postepenim gašenjem svetla"
+    ]
+   }
   },
   "film-ko-to-tamo": {
    "topic": "filmovi",
@@ -331,7 +539,15 @@
     "komedija"
    ],
    "added": "2026-12-30",
-   "url": "https://sr.wikipedia.org/sr-latn/Ко_то_тамо_пева"
+   "url": "https://sr.wikipedia.org/sr-latn/Ко_то_тамо_пева",
+   "quiz": {
+    "q": "Kad se odvija radnja filma „Ko to tamo peva“?",
+    "a": [
+     "Dan pre bombardovanja Beograda",
+     "Na dan oslobođenja Beograda",
+     "Na početku Prvog svetskog rata"
+    ]
+   }
   },
   "film-krupni-plan": {
    "topic": "filmovi",
@@ -343,7 +559,15 @@
     "Iran",
     "dokumentarno i igrano"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Ko igra glavne uloge u „Krupnom planu“?",
+    "a": [
+     "Stvarni učesnici slučaja",
+     "Poznati iranski glumci",
+     "Studenti glume iz Teherana"
+    ]
+   }
   },
   "film-kuljesov": {
    "topic": "filmovi",
@@ -355,7 +579,15 @@
     "opažanje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Kuleshov_effect"
+   "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
+   "quiz": {
+    "q": "Šta pokazuje eksperiment Kulješova?",
+    "a": [
+     "Značenje nastaje u spoju dva kadra",
+     "Dobar glumac ne sme da menja izraz",
+     "Publika pamti samo prvi kadar"
+    ]
+   }
   },
   "film-la-zete": {
    "topic": "filmovi",
@@ -368,7 +600,15 @@
     "montaža",
     "kratki film"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Od čega je gotovo ceo sastavljen film La Jetée?",
+    "a": [
+     "Od nepokretnih fotografija",
+     "Od crteža ugljenom",
+     "Od snimaka iz arhiva"
+    ]
+   }
   },
   "film-ozu": {
    "topic": "filmovi",
@@ -380,7 +620,15 @@
     "sporost"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Tokyo_Story"
+   "url": "https://en.wikipedia.org/wiki/Tokyo_Story",
+   "quiz": {
+    "q": "Šta Ozu stavlja između scena u „Tokijskoj priči“?",
+    "a": [
+     "Mirne kadrove dimnjaka i praznih soba",
+     "Natpise s objašnjenjem radnje",
+     "Kratke snove likova"
+    ]
+   }
   },
   "film-rasomon": {
    "topic": "filmovi",
@@ -392,7 +640,15 @@
     "istina"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Rashomon"
+   "url": "https://en.wikipedia.org/wiki/Rashomon",
+   "quiz": {
+    "q": "Po čemu se razlikuju svedočenja u „Rašomonu“?",
+    "a": [
+     "Svako čuva sliku o sebi",
+     "Svako okrivljuje istu osobu",
+     "Svako opisuje drugi zločin"
+    ]
+   }
   },
   "geo-cirkon": {
    "topic": "geologija",
@@ -404,7 +660,15 @@
     "rana Zemlja"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Hadean_zircon"
+   "url": "https://en.wikipedia.org/wiki/Hadean_zircon",
+   "quiz": {
+    "q": "Šta je posebno kod cirkona iz Džek Hilsa?",
+    "a": [
+     "Stariji su od svih poznatih stena u kojima su nastali",
+     "Pali su na Zemlju s meteoritom",
+     "Nastali su u vreme dinosaurusa"
+    ]
+   }
   },
   "geo-iridijum": {
    "topic": "geologija",
@@ -416,7 +680,15 @@
     "geohemija"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Alvarez_hypothesis"
+   "url": "https://en.wikipedia.org/wiki/Alvarez_hypothesis",
+   "quiz": {
+    "q": "Zašto je iridijum u glini ukazao na udar asteroida?",
+    "a": [
+     "Redak je u Zemljinoj kori, a češći u asteroidima",
+     "Nastaje samo pri vulkanskim erupcijama",
+     "Taloži se samo u dubokom moru"
+    ]
+   }
   },
   "geo-jadarit": {
    "topic": "geologija",
@@ -428,7 +700,15 @@
     "mineralogija"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Jadarite"
+   "url": "https://en.wikipedia.org/wiki/Jadarite",
+   "quiz": {
+    "q": "Koja dva tražena elementa sadrži jadarit?",
+    "a": [
+     "Litijum i bor",
+     "Litijum i kobalt",
+     "Bor i nikl"
+    ]
+   }
   },
   "geo-mesinijan": {
    "topic": "geologija",
@@ -440,7 +720,15 @@
     "Sredozemlje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Messinian_salinity_crisis"
+   "url": "https://en.wikipedia.org/wiki/Messinian_salinity_crisis",
+   "quiz": {
+    "q": "Šta je ostalo na dnu Sredozemlja kad se veza s Atlantikom prekinula?",
+    "a": [
+     "Debele naslage soli i gipsa",
+     "Debeo sloj uglja",
+     "Lava iz podmorskih vulkana"
+    ]
+   }
   },
   "geo-naica": {
    "topic": "geologija",
@@ -453,7 +741,15 @@
     "gips",
     "Meksiko"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta je kristalima u Naiki omogućilo da toliko porastu?",
+    "a": [
+     "Vrlo stabilni uslovi i malo novih jezgara",
+     "Nagli prilivi tople vode",
+     "Visok pritisak na velikoj dubini"
+    ]
+   }
   },
   "geo-oklo": {
    "topic": "geologija",
@@ -466,7 +762,15 @@
     "izotopi",
     "Gabon"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta je odalo prirodni reaktor u Oklu?",
+    "a": [
+     "Mali manjak uranijuma-235",
+     "Povišena temperatura stena",
+     "Svetlucanje rude u mraku"
+    ]
+   }
   },
   "geo-porfiri": {
    "topic": "geologija",
@@ -478,7 +782,15 @@
     "ležišta"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Porphyry_copper_deposit"
+   "url": "https://en.wikipedia.org/wiki/Porphyry_copper_deposit",
+   "quiz": {
+    "q": "Zašto se isplate porfirska ležišta s manje od 1% bakra?",
+    "a": [
+     "Zbog ogromne količine rude",
+     "Zbog plitkih, bogatih žila",
+     "Zbog velikog sadržaja gvožđa"
+    ]
+   }
   },
   "geo-siccar": {
    "topic": "geologija",
@@ -490,7 +802,15 @@
     "diskordancija"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Siccar_Point"
+   "url": "https://en.wikipedia.org/wiki/Siccar_Point",
+   "quiz": {
+    "q": "Šta je Haton shvatio na Sikar Pointu?",
+    "a": [
+     "Da granica između stena krije ogromno vreme",
+     "Da su svi slojevi nastali istovremeno",
+     "Da je Škotska nekad bila vulkan"
+    ]
+   }
   },
   "ggr-cerknica": {
    "topic": "geografija",
@@ -503,7 +823,15 @@
     "Slovenija",
     "hidrologija"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Zašto Cerkniško jezero menja veličinu?",
+    "a": [
+     "Voda otiče kroz ponore u krasu",
+     "Brana ga puni i prazni",
+     "Otapa se obližnji lednik"
+    ]
+   }
   },
   "ggr-cimboraso": {
    "topic": "geografija",
@@ -515,7 +843,15 @@
     "merenje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Chimborazo"
+   "url": "https://en.wikipedia.org/wiki/Chimborazo",
+   "quiz": {
+    "q": "Po čemu Čimboraso nadmašuje Everest?",
+    "a": [
+     "Vrh mu je najdalje od središta Zemlje",
+     "Viši je iznad nivoa mora",
+     "Viši je od podnožja do vrha"
+    ]
+   }
   },
   "ggr-diomedi": {
    "topic": "geografija",
@@ -527,7 +863,15 @@
     "vremenske zone",
     "Nova godina"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta prolazi između Velikog i Malog Diomeda?",
+    "a": [
+     "Datumska granica",
+     "Ekvator",
+     "Severni polarni krug"
+    ]
+   }
   },
   "ggr-merkator": {
    "topic": "geografija",
@@ -539,7 +883,15 @@
     "projekcije"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Mercator_projection"
+   "url": "https://en.wikipedia.org/wiki/Mercator_projection",
+   "quiz": {
+    "q": "Šta Merkatorova karta čuva, po cenu površina?",
+    "a": [
+     "Uglove",
+     "Udaljenosti",
+     "Oblik celih kontinenata"
+    ]
+   }
   },
   "ggr-nemo": {
    "topic": "geografija",
@@ -551,7 +903,15 @@
     "svemir"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+   "url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility",
+   "quiz": {
+    "q": "Ko su često najbliži ljudi tački Nemo?",
+    "a": [
+     "Astronauti na svemirskoj stanici",
+     "Ribari s Novog Zelanda",
+     "Istraživači na Antarktiku"
+    ]
+   }
   },
   "ggr-nerodimka": {
    "topic": "geografija",
@@ -563,7 +923,15 @@
     "Balkan"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Nerodime_(river)"
+   "url": "https://en.wikipedia.org/wiki/Nerodime_(river)",
+   "quiz": {
+    "q": "Po čemu je Nerodimka posebna?",
+    "a": [
+     "Račva se i teče u dva mora",
+     "Teče uzbrdo jednim delom toka",
+     "Cela teče ispod zemlje"
+    ]
+   }
   },
   "ggr-obala": {
    "topic": "geografija",
@@ -575,7 +943,15 @@
     "merenje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Coastline_paradox"
+   "url": "https://en.wikipedia.org/wiki/Coastline_paradox",
+   "quiz": {
+    "q": "Zašto obala nema jednu tačnu dužinu?",
+    "a": [
+     "Kraći lenjir hvata više krivina",
+     "Plima je stalno pomera",
+     "Države je mere različitim jedinicama"
+    ]
+   }
   },
   "ggr-sahara": {
    "topic": "geografija",
@@ -587,7 +963,15 @@
     "ciklusi"
    ],
    "added": "2026-12-30",
-   "url": "https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants"
+   "url": "https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants",
+   "quiz": {
+    "q": "Šta saharska prašina donosi Amazoniji?",
+    "a": [
+     "Fosfor",
+     "Vodu",
+     "Seme biljaka"
+    ]
+   }
   },
   "ist-1177": {
    "topic": "istorija",
@@ -599,7 +983,15 @@
     "sistemi"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/1177_B.C.:_The_Year_Civilization_Collapsed"
+   "url": "https://en.wikipedia.org/wiki/1177_B.C.:_The_Year_Civilization_Collapsed",
+   "quiz": {
+    "q": "Kako Klajn objašnjava slom oko 1200. p. n. e?",
+    "a": [
+     "Spletom više povezanih kriza",
+     "Isključivo napadom naroda s mora",
+     "Jednom velikom erupcijom"
+    ]
+   }
   },
   "ist-antikitera": {
    "topic": "istorija",
@@ -611,7 +1003,15 @@
     "antika"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "quiz": {
+    "q": "Čemu je služio mehanizam sa Antikitere?",
+    "a": [
+     "Praćenju Sunca, Meseca i pomračenja",
+     "Merenju dubine mora",
+     "Kovanju novca"
+    ]
+   }
   },
   "ist-belovode": {
    "topic": "istorija",
@@ -624,7 +1024,15 @@
     "Srbija"
    ],
    "added": "2026-12-30",
-   "url": "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/research-directory/material-worlds/rise-metallurgy-eurasia"
+   "url": "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/research-directory/material-worlds/rise-metallurgy-eurasia",
+   "quiz": {
+    "q": "Šta je nađeno na Belovodama?",
+    "a": [
+     "Tragovi topljenja bakra stari oko 7.000 godina",
+     "Najstariji gvozdeni mač u Evropi",
+     "Rimski rudnik srebra"
+    ]
+   }
   },
   "ist-dubrovnik-karantin": {
    "topic": "istorija",
@@ -637,7 +1045,15 @@
     "kuga",
     "karantin"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta je Dubrovnik uveo 1377. godine?",
+    "a": [
+     "Izolaciju pridošlica iz zaraženih krajeva",
+     "Zabranu svake trgovine",
+     "Obavezno vakcinisanje mornara"
+    ]
+   }
   },
   "ist-kalendar-1919": {
    "topic": "istorija",
@@ -650,7 +1066,15 @@
     "Srbija",
     "1919"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Zašto je posle 14. januara 1919. došao 28?",
+    "a": [
+     "Prešlo se na gregorijanski kalendar",
+     "Greškom u štampanju kalendara",
+     "Zbog računanja vremena po Beču"
+    ]
+   }
   },
   "ist-karington": {
    "topic": "istorija",
@@ -662,7 +1086,15 @@
     "tehnologija"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Carrington_Event"
+   "url": "https://en.wikipedia.org/wiki/Carrington_Event",
+   "quiz": {
+    "q": "Kako su telegrafi radili bez baterija 1859. godine?",
+    "a": [
+     "Na struju koju je izazvala solarna oluja",
+     "Na struju iz munja",
+     "Na ručni pogon"
+    ]
+   }
   },
   "ist-semelvajs": {
    "topic": "istorija",
@@ -674,7 +1106,15 @@
     "ubeđivanje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+   "quiz": {
+    "q": "Zašto kolege nisu prihvatile Semelvajsov rezultat?",
+    "a": [
+     "Nije imao objašnjenje, a krivio je lekare",
+     "Smrtnost se nije smanjila",
+     "Podatke je držao u tajnosti"
+    ]
+   }
   },
   "ist-tambora": {
    "topic": "istorija",
@@ -686,7 +1126,15 @@
     "književnost"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+   "quiz": {
+    "q": "Kakve veze ima vulkan Tambora s „Frankenštajnom“?",
+    "a": [
+     "Hladno leto posle erupcije zatvorilo je pisce u kuću",
+     "Meri Šeli je videla erupciju",
+     "Radnja romana je na Tambori"
+    ]
+   }
   },
   "knj-borhes": {
    "topic": "knjige",
@@ -698,7 +1146,15 @@
     "kratka priča"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel"
+   "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel",
+   "quiz": {
+    "q": "Zašto je Borhesova biblioteka sa svim knjigama beskorisna?",
+    "a": [
+     "Istina se gubi među bezbroj lažnih verzija",
+     "Knjige su zaključane",
+     "Pisana je izmišljenim jezikom"
+    ]
+   }
   },
   "knj-cuprija": {
    "topic": "knjige",
@@ -710,7 +1166,15 @@
     "vreme"
    ],
    "added": "2026-12-30",
-   "url": "https://sr.wikipedia.org/sr-latn/На_Дрини_ћуприја"
+   "url": "https://sr.wikipedia.org/sr-latn/На_Дрини_ћуприја",
+   "quiz": {
+    "q": "Šta je stalno u romanu „Na Drini ćuprija“?",
+    "a": [
+     "Most",
+     "Jedna porodica",
+     "Carstvo"
+    ]
+   }
   },
   "knj-dervis": {
    "topic": "knjige",
@@ -722,7 +1186,15 @@
     "moć"
    ],
    "added": "2026-12-30",
-   "url": "https://sr.wikipedia.org/sr-latn/Дервиш_и_смрт"
+   "url": "https://sr.wikipedia.org/sr-latn/Дервиш_и_смрт",
+   "quiz": {
+    "q": "Šta izbacuje Ahmeda Nurudina iz mirnog života?",
+    "a": [
+     "Hapšenje brata",
+     "Gubitak vere",
+     "Dolazak neprijateljske vojske"
+    ]
+   }
   },
   "knj-enciklopedija-mrtvih": {
    "topic": "knjige",
@@ -735,7 +1207,15 @@
     "pamćenje",
     "priča"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Ko ulazi u Kišovu enciklopediju mrtvih?",
+    "a": [
+     "Oni kojih nema ni u jednoj drugoj",
+     "Samo pisci i umetnici",
+     "Samo stradali u ratovima"
+    ]
+   }
   },
   "knj-frankl": {
    "topic": "knjige",
@@ -747,7 +1227,15 @@
     "psihologija"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Man's_Search_for_Meaning"
+   "url": "https://en.wikipedia.org/wiki/Man's_Search_for_Meaning",
+   "quiz": {
+    "q": "Šta po Franklu čoveku ne mogu da oduzmu?",
+    "a": [
+     "Izbor stava prema onome što ga snađe",
+     "Nadu u brzo oslobođenje",
+     "Uspomene na detinjstvo"
+    ]
+   }
   },
   "knj-ivan-iljic": {
    "topic": "knjige",
@@ -759,7 +1247,15 @@
     "smrtnost"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/The_Death_of_Ivan_Ilyich"
+   "url": "https://en.wikipedia.org/wiki/The_Death_of_Ivan_Ilyich",
+   "quiz": {
+    "q": "Šta se Ivan Iljič pita kad se razboli?",
+    "a": [
+     "Da li je živeo kako treba ili kako se očekivalo",
+     "Ko će naslediti njegov položaj",
+     "Zašto nije više putovao"
+    ]
+   }
   },
   "knj-kalvino": {
    "topic": "knjige",
@@ -771,7 +1267,15 @@
     "kratke forme"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Invisible_Cities"
+   "url": "https://en.wikipedia.org/wiki/Invisible_Cities",
+   "quiz": {
+    "q": "Koji grad Marko Polo krije u opisima svih ostalih?",
+    "a": [
+     "Veneciju",
+     "Rim",
+     "Samarkand"
+    ]
+   }
   },
   "knj-periodni-sistem": {
    "topic": "knjige",
@@ -784,7 +1288,15 @@
     "memoari",
     "Italija"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Po čemu su nazvana poglavlja Levijeve knjige?",
+    "a": [
+     "Po hemijskim elementima",
+     "Po gradovima",
+     "Po mesecima u godini"
+    ]
+   }
   },
   "krit-246": {
    "topic": "kriticko",
@@ -796,7 +1308,15 @@
     "hipoteze"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Confirmation_bias"
+   "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+   "quiz": {
+    "q": "Koje je pravo pravilo iza niza 2, 4, 6 u Vejsonovom zadatku?",
+    "a": [
+     "Rastući brojevi",
+     "Parni brojevi",
+     "Brojevi deljivi sa dva"
+    ]
+   }
   },
   "krit-avioni": {
    "topic": "kriticko",
@@ -808,7 +1328,15 @@
     "statistika"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+   "url": "https://en.wikipedia.org/wiki/Survivorship_bias",
+   "quiz": {
+    "q": "Gde je Vald savetovao da se ojačaju avioni?",
+    "a": [
+     "Tamo gde preživeli nemaju rupe",
+     "Tamo gde preživeli imaju najviše rupa",
+     "Jednako po celom avionu"
+    ]
+   }
   },
   "krit-berkli": {
    "topic": "kriticko",
@@ -820,7 +1348,15 @@
     "statistika",
     "Simpsonov paradoks"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta pokazuje Simpsonov paradoks?",
+    "a": [
+     "Zbir može da pokaže suprotno od grupa",
+     "Mali uzorak je uvek netačan",
+     "Prosek je uvek bolji od medijane"
+    ]
+   }
   },
   "krit-gudhart": {
    "topic": "kriticko",
@@ -832,7 +1368,15 @@
     "podsticaji"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Goodhart's_law"
+   "url": "https://en.wikipedia.org/wiki/Goodhart's_law",
+   "quiz": {
+    "q": "Šta se dešava kad mera postane cilj?",
+    "a": [
+     "Prestaje da bude dobra mera",
+     "Postaje preciznija",
+     "Ljudi prestaju da je prate"
+    ]
+   }
   },
   "krit-ograda": {
    "topic": "kriticko",
@@ -844,7 +1388,15 @@
     "promene"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_Fence"
+   "url": "https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_Fence",
+   "quiz": {
+    "q": "Šta treba uraditi pre nego što ukloniš Čestertonovu ogradu?",
+    "a": [
+     "Saznati zašto je postavljena",
+     "Pitati za mišljenje većinu",
+     "Postaviti novu na istom mestu"
+    ]
+   }
   },
   "krit-osnovna-stopa": {
    "topic": "kriticko",
@@ -856,7 +1408,15 @@
     "Bajes"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy"
+   "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy",
+   "quiz": {
+    "q": "Test greši kod 5% zdravih, a bolest ima 1 od 1.000. Koliko znači pozitivan nalaz?",
+    "a": [
+     "Oko 2% šanse da je bolest tu",
+     "Oko 95% šanse da je bolest tu",
+     "Oko 50% šanse da je bolest tu"
+    ]
+   }
   },
   "krit-pametni-hans": {
    "topic": "kriticko",
@@ -869,7 +1429,15 @@
     "slepi test",
     "eksperiment"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Kako je konj Hans pogađao rezultate?",
+    "a": [
+     "Čitao je nesvesne pokrete ispitivača",
+     "Pamtio je redosled pitanja",
+     "Stvarno je umeo da sabira do deset"
+    ]
+   }
   },
   "krit-regresija": {
    "topic": "kriticko",
@@ -881,7 +1449,15 @@
     "uzročnost"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+   "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean",
+   "quiz": {
+    "q": "Zašto posle vrlo lošeg leta obično sledi bolji?",
+    "a": [
+     "Rezultat se prirodno vraća ka proseku",
+     "Grdnja povećava pažnju",
+     "Pilot se u međuvremenu odmori"
+    ]
+   }
   },
   "moz-ciscenje-sna": {
    "topic": "mozak",
@@ -893,7 +1469,15 @@
     "san",
     "sporna pitanja"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta je sporno oko sna i „pranja“ mozga?",
+    "a": [
+     "Jedno istraživanje je izmerilo sporije čišćenje u snu",
+     "Dokazano je da san nije potreban",
+     "Mozak u snu potpuno miruje"
+    ]
+   }
   },
   "moz-lutanje": {
    "topic": "mozak",
@@ -905,7 +1489,15 @@
     "odmor"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Default_mode_network"
+   "url": "https://en.wikipedia.org/wiki/Default_mode_network",
+   "quiz": {
+    "q": "Šta rade određene oblasti mozga kad nemaš zadatak?",
+    "a": [
+     "Postaju aktivnije",
+     "Potpuno se gase",
+     "Upravljaju samo disanjem"
+    ]
+   }
   },
   "moz-prisecanje": {
    "topic": "mozak",
@@ -917,7 +1509,15 @@
     "pamćenje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Testing_effect"
+   "url": "https://en.wikipedia.org/wiki/Testing_effect",
+   "quiz": {
+    "q": "Šta je posle nedelju dana dalo bolje pamćenje?",
+    "a": [
+     "Pokušaj prisećanja",
+     "Ponovno čitanje",
+     "Podvlačenje teksta"
+    ]
+   }
   },
   "moz-setnja": {
    "topic": "mozak",
@@ -929,7 +1529,15 @@
     "odmor"
    ],
    "added": "2026-12-30",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4507237"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4507237",
+   "quiz": {
+    "q": "Posle koje šetnje je bilo manje vrćenja negativnih misli?",
+    "a": [
+     "Posle šetnje kroz prirodu",
+     "Posle šetnje pored puta",
+     "Posle obe podjednako"
+    ]
+   }
   },
   "moz-taksisti": {
    "topic": "mozak",
@@ -942,7 +1550,15 @@
     "učenje",
     "navigacija"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta se promenilo kod taksista koji su položili ispit?",
+    "a": [
+     "Uvećao se zadnji deo hipokampusa",
+     "Uvećao se ceo mozak",
+     "Poboljšale su se sve vrste pamćenja"
+    ]
+   }
   },
   "moz-telefon": {
    "topic": "mozak",
@@ -954,19 +1570,35 @@
     "navike"
    ],
    "added": "2026-12-30",
-   "url": "https://www.bps.org.uk/research-digest/revisiting-brain-drain-effect"
+   "url": "https://www.bps.org.uk/research-digest/revisiting-brain-drain-effect",
+   "quiz": {
+    "q": "Koliko je siguran nalaz da telefon na stolu slabi razmišljanje?",
+    "a": [
+     "Ponavljanja su dala mešovite rezultate",
+     "Potvrđen je u svim studijama",
+     "Važi samo za decu"
+    ]
+   }
   },
   "moz-zaboravljanje": {
    "topic": "mozak",
    "title": "Zaboravljanje je najbrže na početku",
-   "body": "Ebinghaus je na sebi merio koliko pamti besmislene slogove. Najviše je gubio u prvim satima i danima, a zatim sve sporije.\n\nPonavljanje u sve većim razmacima koristi baš taj oblik. Zato se i ovde sačuvane kartice vraćaju posle 2, 7, 21 i 60 dana.",
+   "body": "Ebinghaus je na sebi merio koliko pamti besmislene slogove. Najviše je gubio u prvim satima i danima, a zatim sve sporije.\n\nPonavljanje u sve većim razmacima koristi baš taj oblik. Zato se i ovde pitanja iz kviza vraćaju posle nedelju dana, tri nedelje i dva meseca.",
    "source": "Herman Ebinghaus, O pamćenju, 1885",
    "tags": [
     "ponavljanje",
     "pamćenje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+   "url": "https://en.wikipedia.org/wiki/Forgetting_curve",
+   "quiz": {
+    "q": "Kad se po Ebinghausu najviše zaboravlja?",
+    "a": [
+     "U prvim satima i danima",
+     "Posle prvih mesec dana",
+     "Ravnomerno tokom godine"
+    ]
+   }
   },
   "moz-zlatna-ribica": {
    "topic": "mozak",
@@ -978,7 +1610,15 @@
     "mitovi"
    ],
    "added": "2026-12-30",
-   "url": "https://www.bbc.com/news/health-38896790"
+   "url": "https://www.bbc.com/news/health-38896790",
+   "quiz": {
+    "q": "Šta je s tvrdnjom da pažnja traje osam sekundi?",
+    "a": [
+     "Pouzdan izvor nije nađen",
+     "Dokazana je na velikom uzorku",
+     "Važi samo za zlatne ribice"
+    ]
+   }
   },
   "pri-beloglavi-sup": {
    "topic": "priroda",
@@ -991,7 +1631,15 @@
     "ptice",
     "zaštita"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Čime se hrani beloglavi sup?",
+    "a": [
+     "Uginulim životinjama",
+     "Ribom iz jezera",
+     "Sitnim glodarima koje lovi"
+    ]
+   }
   },
   "pri-cigra": {
    "topic": "priroda",
@@ -1003,7 +1651,15 @@
     "seobe"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Arctic_tern"
+   "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+   "quiz": {
+    "q": "Zašto polarna čigra ne leti pravom linijom?",
+    "a": [
+     "Duži put uz vetar joj je lakši",
+     "Loše se orijentiše",
+     "Izbegava let iznad mora"
+    ]
+   }
   },
   "pri-covecja-ribica": {
    "topic": "priroda",
@@ -1016,7 +1672,15 @@
     "pećine",
     "Balkan"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Kako se tumači mirovanje čovečje ribice?",
+    "a": [
+     "Kao štednja energije u mraku s malo hrane",
+     "Kao posledica bolesti",
+     "Kao zimski san"
+    ]
+   }
   },
   "pri-dugozivac": {
    "topic": "priroda",
@@ -1028,7 +1692,15 @@
     "mirovanje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Tardigrade"
+   "url": "https://en.wikipedia.org/wiki/Tardigrade",
+   "quiz": {
+    "q": "Kako dugoživac preživi isušivanje?",
+    "a": [
+     "Skoro potpuno zaustavi metabolizam",
+     "Ukopa se duboko u zemlju",
+     "Upija vodu iz vazduha"
+    ]
+   }
   },
   "pri-gljive": {
    "topic": "priroda",
@@ -1040,7 +1712,15 @@
     "skepsa"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network"
+   "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network",
+   "quiz": {
+    "q": "Šta kaže pregled istraživanja o „razgovoru“ drveća?",
+    "a": [
+     "Dokazi u pravim šumama su slabiji nego što se priča",
+     "Potvrđeno je da drveće šalje poruke",
+     "Gljive u tlu ne povezuju korenje"
+    ]
+   }
   },
   "pri-hobotnica": {
    "topic": "priroda",
@@ -1052,7 +1732,15 @@
     "inteligencija"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Other_Minds:_The_Octopus,_the_Sea,_and_the_Deep_Origins_of_Consciousness"
+   "url": "https://en.wikipedia.org/wiki/Other_Minds:_The_Octopus,_the_Sea,_and_the_Deep_Origins_of_Consciousness",
+   "quiz": {
+    "q": "Gde je većina neurona hobotnice?",
+    "a": [
+     "U kracima",
+     "U mozgu",
+     "Oko očiju"
+    ]
+   }
   },
   "pri-pando": {
    "topic": "priroda",
@@ -1064,7 +1752,15 @@
     "klonovi"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Pando_(tree)"
+   "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
+   "quiz": {
+    "q": "Šta je Pando?",
+    "a": [
+     "Hiljade stabala sa zajedničkim korenom",
+     "Najviše pojedinačno drvo na svetu",
+     "Najstarija šuma četinara"
+    ]
+   }
   },
   "pri-vrane": {
    "topic": "priroda",
@@ -1076,7 +1772,15 @@
     "pamćenje"
    ],
    "added": "2026-12-30",
-   "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+   "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces",
+   "quiz": {
+    "q": "Šta ukazuje na to da vrane uče jedna od druge?",
+    "a": [
+     "Na masku reaguju i one koje nisu bile hvatane",
+     "Sve žive u istom gnezdu",
+     "Reaguju na svaku masku"
+    ]
+   }
   },
   "sf-capek-robot": {
    "topic": "scifi",
@@ -1089,7 +1793,15 @@
     "Čapek",
     "rad"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Odakle potiče reč „robot“?",
+    "a": [
+     "Od češke reči za prinudni rad",
+     "Od latinske reči za mašinu",
+     "Od imena izumitelja"
+    ]
+   }
   },
   "sf-covek-praznih-saka": {
    "topic": "scifi",
@@ -1101,7 +1813,15 @@
     "društvo"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/The_Dispossessed"
+   "url": "https://en.wikipedia.org/wiki/The_Dispossessed",
+   "quiz": {
+    "q": "Šta na Anaresu kažnjava ljude iako nema zakona?",
+    "a": [
+     "Običaj i mišljenje okoline",
+     "Tajna policija",
+     "Mašine koje ih nadziru"
+    ]
+   }
   },
   "sf-dina": {
    "topic": "scifi",
@@ -1113,7 +1833,15 @@
     "ekologija"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Dune_(novel)"
+   "url": "https://en.wikipedia.org/wiki/Dune_(novel)",
+   "quiz": {
+    "q": "Na šta je Herbert u „Dini“ hteo da upozori?",
+    "a": [
+     "Na slepo poverenje u harizmatičnog vođu",
+     "Na opasnost od robota",
+     "Na putovanje kroz vreme"
+    ]
+   }
   },
   "sf-leibovic": {
    "topic": "scifi",
@@ -1125,7 +1853,15 @@
     "postapokalipsa",
     "znanje"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta rade monasi u „Kantikulumu za Leibovica“?",
+    "a": [
+     "Čuvaju zapise koje ne razumeju",
+     "Uništavaju opasno znanje",
+     "Grade novu atomsku bombu"
+    ]
+   }
   },
   "sf-mracna-suma": {
    "topic": "scifi",
@@ -1137,7 +1873,15 @@
     "teorija igara"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/The_Dark_Forest"
+   "url": "https://en.wikipedia.org/wiki/The_Dark_Forest",
+   "quiz": {
+    "q": "Zašto civilizacije u „Mračnoj šumi“ ćute?",
+    "a": [
+     "Ne mogu da znaju tuđe namere",
+     "Nemaju dovoljno jake predajnike",
+     "Tako im nalaže zajednički zakon"
+    ]
+   }
   },
   "sf-piknik": {
    "topic": "scifi",
@@ -1149,7 +1893,15 @@
     "Stalker"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Roadside_Picnic"
+   "url": "https://en.wikipedia.org/wiki/Roadside_Picnic",
+   "quiz": {
+    "q": "S čim se u romanu Strugackih poredi poseta vanzemaljaca?",
+    "a": [
+     "S piknikom posle kog ostaje smeće",
+     "S vojnom invazijom",
+     "S naučnom ekspedicijom"
+    ]
+   }
   },
   "sf-slepovid": {
    "topic": "scifi",
@@ -1161,7 +1913,15 @@
     "AI"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Blindsight_(Watts_novel)"
+   "url": "https://en.wikipedia.org/wiki/Blindsight_(Watts_novel)",
+   "quiz": {
+    "q": "Kakva bića zamišlja „Slepovid“?",
+    "a": [
+     "Inteligentna, ali bez svesti",
+     "Svesna, ali bez inteligencije",
+     "Slepa, ali s jakim osećanjima"
+    ]
+   }
   },
   "sf-solaris": {
    "topic": "scifi",
@@ -1173,7 +1933,15 @@
     "saznanje"
    ],
    "added": "2026-12-30",
-   "url": "https://en.wikipedia.org/wiki/Solaris_(novel)"
+   "url": "https://en.wikipedia.org/wiki/Solaris_(novel)",
+   "quiz": {
+    "q": "Zašto po Lemu ne uspeva kontakt na Solarisu?",
+    "a": [
+     "Ljudi u svemiru traže ogledalo",
+     "Okean namerno laže",
+     "Niko ne ume da sleti na planetu"
+    ]
+   }
   },
   "ume-27-sekundi": {
    "topic": "umetnost",
@@ -1185,7 +1953,15 @@
     "pažnja",
     "muzeji"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Koliko su posetioci u proseku gledali jednu poznatu sliku?",
+    "a": [
+     "Oko pola minuta",
+     "Oko tri minuta",
+     "Oko deset minuta"
+    ]
+   }
   },
   "ume-beli-andjeo": {
    "topic": "umetnost",
@@ -1197,7 +1973,15 @@
     "Srbija",
     "freske"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Na šta pokazuje Beli anđeo u Mileševi?",
+    "a": [
+     "Na prazan Hristov grob",
+     "Na manastir u daljini",
+     "Na kralja Vladislava"
+    ]
+   }
   },
   "ume-fontana": {
    "topic": "umetnost",
@@ -1209,7 +1993,15 @@
     "avangarda",
     "definicije"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Koje je pitanje Dišanova „Fontana“ stavila u prvi plan?",
+    "a": [
+     "Ko odlučuje šta je umetnost",
+     "Kako se pravi porcelan",
+     "Šta je lepo u prirodi"
+    ]
+   }
   },
   "ume-kejdz-halberstat": {
    "topic": "umetnost",
@@ -1222,7 +2014,15 @@
     "vreme",
     "Nemačka"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Koliko je planirano da traje Kejdžovo delo u Halberštatu?",
+    "a": [
+     "639 godina",
+     "24 sata",
+     "100 godina"
+    ]
+   }
   },
   "ume-ogledalo": {
    "topic": "umetnost",
@@ -1234,7 +2034,15 @@
     "detalji",
     "Flandrija"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Šta se vidi u ogledalu na portretu Arnolfinijevih?",
+    "a": [
+     "Par s leđa i još dve osobe",
+     "Samo prazna soba",
+     "Lice naručioca slike"
+    ]
+   }
   },
   "ume-talas": {
    "topic": "umetnost",
@@ -1246,7 +2054,15 @@
     "Japan",
     "pigmenti"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Odakle je plava boja u Hokusaijevom „Velikom talasu“?",
+    "a": [
+     "Iz Berlina, pruska plava",
+     "Iz Japana, od indiga",
+     "Iz Avganistana, od lapis lazulija"
+    ]
+   }
   },
   "ume-ultramarin": {
    "topic": "umetnost",
@@ -1258,7 +2074,15 @@
     "pigmenti",
     "minerali"
    ],
-   "added": "2026-12-30"
+   "added": "2026-12-30",
+   "quiz": {
+    "q": "Od čega se pravio prirodni ultramarin?",
+    "a": [
+     "Od stene lapis lazuli",
+     "Od morskih školjki",
+     "Od bakarne rđe"
+    ]
+   }
   },
   "geo-milankovic": {
    "topic": "geologija",
@@ -1271,7 +2095,15 @@
     "paleoklima",
     "sedimenti"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta po Milankoviću upravlja ritmom ledenih doba?",
+    "a": [
+     "Promene Zemljine orbite i ose",
+     "Promene u sjaju Sunca",
+     "Pomeranje kontinenata"
+    ]
+   }
   },
   "sf-batler-sejac": {
    "topic": "scifi",
@@ -1284,7 +2116,15 @@
     "klima",
     "SAD"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta je osnova novog verovanja u „Paraboli o sejaču“?",
+    "a": [
+     "Bog je promena",
+     "Bog je mašina",
+     "Bog je zaboravio ljude"
+    ]
+   }
   },
   "fil-ribe": {
    "topic": "filozofija",
@@ -1297,7 +2137,15 @@
     "tuđi um",
     "znanje"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta je u osnovi spora o srećnim ribama?",
+    "a": [
+     "Kako znamo šta drugi oseća",
+     "Da li ribe imaju pamćenje",
+     "Ko ima pravo da peca"
+    ]
+   }
   },
   "ist-ea-nasir": {
    "topic": "istorija",
@@ -1310,7 +2158,15 @@
     "bakar",
     "trgovina"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Na šta se Nani žali trgovcu Ea-nasiru?",
+    "a": [
+     "Na loš kvalitet bakra",
+     "Na preveliku cenu žita",
+     "Na kašnjenje broda s vinom"
+    ]
+   }
   },
   "ggr-zavoj": {
    "topic": "geografija",
@@ -1323,7 +2179,15 @@
     "klizište",
     "jezero"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Kako je nastalo jezero koje je potopilo selo Zavoj?",
+    "a": [
+     "Klizište je pregradilo dolinu",
+     "Pukla je brana uzvodno",
+     "Otopio se lednik"
+    ]
+   }
   },
   "ai-claude-provera": {
    "topic": "ai",
@@ -1336,7 +2200,15 @@
     "Anthropic",
     "poverenje"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta je bilo sporno u aplikaciji Claude krajem 2026?",
+    "a": [
+     "Skrivena provera uređaja korisnika",
+     "Naplata bez pristanka",
+     "Brisanje starih razgovora"
+    ]
+   }
   },
   "krit-forer": {
    "topic": "kriticko",
@@ -1349,7 +2221,15 @@
     "horoskop",
     "samoprocena"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Zašto su Forerovi studenti isti opis smatrali tačnim?",
+    "a": [
+     "Bio je dovoljno opšt da važi za svakoga",
+     "Bio je zasnovan na njihovim odgovorima",
+     "Napisali su ga sami"
+    ]
+   }
   },
   "pri-omorika": {
    "topic": "priroda",
@@ -1362,7 +2242,15 @@
     "Tara",
     "relikt"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Gde danas omorika raste divlje?",
+    "a": [
+     "Samo oko srednjeg toka Drine",
+     "Po celim Alpima",
+     "Svuda po Sibiru"
+    ]
+   }
   },
   "ast-neptun": {
    "topic": "astrofizika",
@@ -1375,7 +2263,15 @@
     "gravitacija",
     "predviđanje"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Kako je pronađen Neptun?",
+    "a": [
+     "Računom iz odstupanja u putanji Urana",
+     "Slučajno, pri posmatranju kometa",
+     "Pomoću prve svemirske sonde"
+    ]
+   }
   },
   "film-kiton-kuca": {
    "topic": "filmovi",
@@ -1388,7 +2284,15 @@
     "kaskaderstvo",
     "SAD"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Zašto Bastera Kitona fasada nije povredila?",
+    "a": [
+     "Stajao je tačno na mestu prozora",
+     "Zid je bio od kartona",
+     "Zamenio ga je kaskader"
+    ]
+   }
   },
   "knj-hazarski": {
    "topic": "knjige",
@@ -1401,7 +2305,15 @@
     "Srbija",
     "nelinearno čitanje"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Po čemu se razlikuju muški i ženski primerak „Hazarskog rečnika“?",
+    "a": [
+     "Po jednom odlomku",
+     "Po celoj radnji",
+     "Po redosledu slova"
+    ]
+   }
   },
   "moz-mirni-odmor": {
    "topic": "mozak",
@@ -1414,7 +2326,15 @@
     "odmor",
     "učenje"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Šta je starijim ispitanicima pomoglo da bolje zapamte priču?",
+    "a": [
+     "Deset minuta mirovanja posle slušanja",
+     "Igra odmah posle slušanja",
+     "Slušanje priče uz muziku"
+    ]
+   }
   },
   "ume-gaudi-lanci": {
    "topic": "umetnost",
@@ -1427,7 +2347,15 @@
     "arhitektura",
     "lančanica"
    ],
-   "added": "2026-12-31"
+   "added": "2026-12-31",
+   "quiz": {
+    "q": "Čemu je Gaudiju služila mreža okačenih kanapa?",
+    "a": [
+     "Da gravitacija sama nađe oblik lukova",
+     "Da izmeri visinu tornja",
+     "Da ukrasi tavanicu crkve"
+    ]
+   }
   }
  }
 }
