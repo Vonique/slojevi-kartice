@@ -1,0 +1,1264 @@
+{
+ "cards": {
+  "ai-akt": {
+   "topic": "ai",
+   "title": "EU je pomerila najstroža AI pravila",
+   "body": "Obaveze za visokorizične AI sisteme trebalo je da počnu u avgustu 2026. Izmene usvojene ovog leta pomeraju ih na 2. decembar 2027. za samostalne sisteme i 2. avgust 2028. za one ugrađene u proizvode.\n\nUvedena je i zabrana sistema koji prave intimne snimke bez pristanka. Odlaganje ne važi za ceo zakon, pa rok treba proveriti za svaki slučaj.",
+   "source": "Future of Privacy Forum, pregled rokova, 2026",
+   "url": "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus",
+   "tags": [
+    "EU",
+    "propisi",
+    "2026"
+   ],
+   "added": "2026-12-30"
+  },
+  "ai-cellgemma": {
+   "topic": "ai",
+   "title": "Model koji predviđa odgovor ćelije na lek",
+   "body": "CellGemma je otvoren Guglov model koji predviđa kako će ljudske ćelije reagovati na moguće terapije. Ideja je da se najslabiji kandidati odbace pre skupih eksperimenata.\n\nPredviđanje ne zamenjuje laboratoriju. Vrednost modela meri se time koliko se njegovih predloga potvrdi u epruveti i kod pacijenata.",
+   "source": "Google, pregled 2026, 29. decembar 2026.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+   "tags": [
+    "biologija",
+    "otvoreni modeli",
+    "2026"
+   ],
+   "added": "2026-12-30"
+  },
+  "ai-gemini": {
+   "topic": "ai",
+   "title": "Gugl deli modele po zanatu",
+   "body": "Među decembarskim modelima su Gemini Titanium, namenjen sajber-bezbednosti, i Gemini Helium, za brz i štedljiv rad. Tu su i Gemini 4 Live i Live Translate, za razgovor i prevođenje uživo.\n\nZanimljiv je pravac: uz jedan opšti model nastaju modeli za određen posao. Opisi kvaliteta su Guglovi, pa ih čitaj kao reklamu dok ne stignu nezavisni testovi.",
+   "source": "Google, pregled 2026, 29. decembar 2026.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+   "tags": [
+    "Google",
+    "modeli",
+    "2026"
+   ],
+   "added": "2026-12-30"
+  },
+  "ai-hipoteze": {
+   "topic": "ai",
+   "title": "AI koji pokušava da obori tvoju hipotezu",
+   "body": "Džef Kers tvrdi da AI u istraživanju ruda ne treba samo da crta mapu „ovde buši“. Predlaže da napravi više suprotstavljenih geoloških hipoteza, a da čovek i AI zajedno biraju podatke koji ih najbolje proveravaju.\n\nDobra bušotina je tada ona koja može da pokaže da grešiš. Rad je predlog metode, a ne dokaz da ona nalazi više ležišta.",
+   "source": "Jef Caers, arXiv, decembar 2025.",
+   "url": "https://arxiv.org/abs/2512.02879",
+   "tags": [
+    "istraživanje ruda",
+    "Bajes"
+   ],
+   "added": "2026-12-30"
+  },
+  "ai-kina-zakon": {
+   "topic": "ai",
+   "title": "Kina piše svoj prvi sveobuhvatni AI zakon",
+   "body": "Stalnom komitetu kineskog parlamenta je 28. decembra 2026. predat nacrt zakona o veštačkoj inteligenciji: šest poglavlja i 81 član. Predviđa nadzor po nivoima i kategorijama, posebna pravila za kritične sisteme i odgovornost za kršenje bezbednosnih obaveza.\n\nTo je tek prvo čitanje, a ne usvojen zakon. Takvi nacrti u Kini obično prolaze tri čitanja, pa se odredbe još mogu menjati.",
+   "source": "Xinhua, 28. decembar 2026.",
+   "url": "https://ceadigilaw.org/en/blog/chinas-first-draft-ai-law-reaches-the-npc-standing-committee/",
+   "tags": [
+    "Kina",
+    "propisi",
+    "2026"
+   ],
+   "added": "2026-12-30"
+  },
+  "ai-mistral-vibe": {
+   "topic": "ai",
+   "title": "Upad u Mistralove radne prostore za AI agente",
+   "body": "Francuska firma Mistral potvrdila je oko 27. decembra 2026. da je napadač pristupio delu privremenih oblačnih okruženja alata Vibe, napravljenih 3. i 4. novembra. U njima su mogli biti kod, otpremljene datoteke i istorije sesija.\n\nKoliko je stvarno kopirano, nije objavljeno. Ako agentu daješ ključeve i tokene, daj mu najmanja moguća prava i kratak rok važenja.",
+   "source": "BleepingComputer i SecurityWeek, decembar 2026.",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "tags": [
+    "bezbednost",
+    "AI agenti",
+    "2026"
+   ],
+   "added": "2026-12-31"
+  },
+  "ai-otkrica": {
+   "topic": "ai",
+   "title": "„AI je našao ležište“: šta pitati",
+   "body": "Kompanija Earth AI navodi uspešnost od 75% u istraživanju ruda. Profesor rudarstva Radživ Ganguli upozorava da se mnoga takva otkrića dešavaju u oblastima koje geolozi već poznaju.\n\nPitaj: šta se računa kao uspeh, koliko je bušotina bilo i šta bi u istoj oblasti postigao dobar tim bez AI.",
+   "source": "Business Insider, preko University of Utah, avgust 2025.",
+   "url": "https://science.utah.edu/cmes/race-to-mine-minerals/",
+   "tags": [
+    "istraživanje ruda",
+    "skepsa"
+   ],
+   "added": "2026-12-30"
+  },
+  "ai-suncatcher": {
+   "topic": "ai",
+   "title": "AI čipovi odlaze u orbitu",
+   "body": "Gugl kroz projekat Suncatcher ispituje da li AI čipovi mogu da rade u svemiru. U godišnjem pregledu kompanija navodi da je lansiranje uspelo.\n\nUspešno lansiranje još nije dokaz da se to isplati. Pregled ne daje rezultate rada, a pitanja su hlađenje, zračenje i popravke.",
+   "source": "Google, pregled 2026, 29. decembar 2026.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+   "tags": [
+    "svemir",
+    "čipovi",
+    "2026"
+   ],
+   "added": "2026-12-30"
+  },
+  "ast-andromeda": {
+   "topic": "astrofizika",
+   "title": "Najdalje što vidiš golim okom",
+   "body": "Na tamnom nebu Andromeda je bleda mrlja. Njena svetlost je krenula pre oko 2,5 miliona godina, kada su u Africi tek nastajali prvi pripadnici roda Homo.\n\nGledati u daljinu znači gledati u prošlost. Pogled ka njoj ne traži ni teleskop, samo mrak i malo strpljenja.",
+   "source": "Galaksija Andromeda, M31",
+   "tags": [
+    "galaksije",
+    "posmatranje neba"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+  },
+  "ast-foton": {
+   "topic": "astrofizika",
+   "title": "Osam minuta puta, hiljade godina izlaska",
+   "body": "Svetlost od površine Sunca do Zemlje stiže za oko osam minuta. Energiji iz jezgra treba mnogo duže da dođe do površine: procene idu od desetina hiljada do preko sto hiljada godina.\n\nU gustoj unutrašnjosti zračenje se neprestano upija i ponovo odašilje u nasumičnom pravcu.",
+   "source": "Prenos zračenja u unutrašnjosti Sunca",
+   "tags": [
+    "Sunce",
+    "svetlost"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Radiative_zone"
+  },
+  "ast-gvozdje": {
+   "topic": "astrofizika",
+   "title": "Tvoja krv je starija od Sunca",
+   "body": "Gvožđe u hemoglobinu nastalo je u zvezdama koje su eksplodirale pre nego što se Sunce formiralo. Vodonik u vodi tvog tela uglavnom potiče iz prvih minuta posle Velikog praska.\n\nTvoje telo je nov raspored vrlo starog materijala.",
+   "source": "Burbidž, Burbidž, Fauler i Hojl, Reviews of Modern Physics, 1957",
+   "tags": [
+    "zvezde",
+    "elementi"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Stellar_nucleosynthesis"
+  },
+  "ast-neutronska": {
+   "topic": "astrofizika",
+   "title": "Zvezda veličine grada",
+   "body": "Neutronska zvezda ima masu veću od Sunčeve, a prečnik od samo dvadesetak kilometara. Kašičica njene materije imala bi masu od nekoliko milijardi tona.\n\nNeke se okrenu stotine puta u sekundi. Kada je Džoslin Bel 1967. uhvatila pravilne impulse prve od njih, izvor je u šali dobio oznaku LGM, „mali zeleni“.",
+   "source": "Džoslin Bel Barnel i Entoni Hjuiš, 1967",
+   "tags": [
+    "neutronske zvezde",
+    "pulsari"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Neutron_star"
+  },
+  "ast-pejn": {
+   "topic": "astrofizika",
+   "title": "Teza koja je Sunce napunila vodonikom",
+   "body": "Sesilija Pejn je iz spektara zvezda 1925. izračunala da su vodonik i helijum ubedljivo najzastupljeniji. To se kosilo s uverenjem da je Sunce sastavom slično Zemlji. Posle primedbe uglednog astronoma Henrija Rasela, u tezi je dodato da taj rezultat gotovo sigurno nije stvaran.\n\nRasel je 1929. i sam došao do istog zaključka. Kad ti podaci protivreče autoritetu, proveri ih ponovo, ali ih nemoj tek tako odbaciti.",
+   "source": "Sesilija Pejn, doktorska teza, 1925.",
+   "url": "https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin",
+   "tags": [
+    "spektroskopija",
+    "zvezde",
+    "istorija nauke"
+   ],
+   "added": "2026-12-30"
+  },
+  "ast-talasi": {
+   "topic": "astrofizika",
+   "title": "Kako smo čuli sudar crnih rupa",
+   "body": "U septembru 2015. detektori LIGO osetili su sudar dve crne rupe udaljene oko 1,3 milijarde svetlosnih godina. Krakovi dugi četiri kilometra promenili su dužinu za mnogo manje od prečnika protona.\n\nAjnštajn je takve talase predvideo vek ranije i sumnjao da će ikada biti izmereni.",
+   "source": "LIGO i Virgo, Physical Review Letters, 2016",
+   "tags": [
+    "gravitacioni talasi",
+    "crne rupe"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves"
+  },
+  "ast-vera-rubin": {
+   "topic": "astrofizika",
+   "title": "Zvezde na rubu koje neće da uspore",
+   "body": "Vera Rubin i Kent Ford merili su koliko brzo se kreće gas u galaksiji Andromedi. Očekivalo se da daleko od središta brzina opada, kao kod spoljnih planeta. Kriva je ostala gotovo ravna.\n\nTo ukazuje na mnogo mase koju ne vidimo. Šta je tamna materija još nije poznato, a manji broj naučnika umesto nje predlaže izmenu zakona gravitacije.",
+   "source": "V. Rubin i W. K. Ford, Astrophysical Journal, 1970.",
+   "url": "https://www.aps.org/apsnews/2023/05/vera-rubin-paper-dark-matter",
+   "tags": [
+    "tamna materija",
+    "galaksije"
+   ],
+   "added": "2026-12-31"
+  },
+  "ast-zracenje": {
+   "topic": "astrofizika",
+   "title": "Šum koji nije bio od golubova",
+   "body": "Penzijas i Vilson su 1964. čuli stalan šum u anteni, iz svih pravaca. Proverili su opremu i očistili golubiji izmet, ali šum je ostao.\n\nBilo je to pozadinsko zračenje, najstarija svetlost koju možemo da vidimo, iz vremena oko 380.000 godina posle Velikog praska. Smetnja je bila otkriće.",
+   "source": "A. Penzijas i R. Vilson, Astrophysical Journal, 1965",
+   "tags": [
+    "Veliki prasak",
+    "slučajna otkrića"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation"
+  },
+  "fil-epiktet": {
+   "topic": "filozofija",
+   "title": "Podela koja štedi živce",
+   "body": "Epiktet počinje „Priručnik“ jednom razlikom: neke stvari zavise od nas, a neke ne. Naši sudovi i postupci zavise. Tuđe mišljenje, ishod i zdravlje samo delimično ili nikako.\n\nPrimena: pre razgovora za posao cilj nije „da me prime“, nego „da se dobro spremim i jasno govorim“.",
+   "source": "Epiktet, Priručnik, 2. vek",
+   "tags": [
+    "stoicizam",
+    "svakodnevica"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Enchiridion_of_Epictetus"
+  },
+  "fil-hjum": {
+   "topic": "filozofija",
+   "title": "Iz „jeste“ ne sledi „treba“",
+   "body": "Hjum je primetio da pisci opisuju kakav svet jeste, pa neopaženo pređu na to kakav treba da bude. Taj korak traži dodatni razlog.\n\n„To je prirodno“ i „tako se oduvek radi“ jesu tvrdnje o činjenicama. Da bi postale preporuka, neko mora da iznese i vrednost koja stoji iza njih.",
+   "source": "Dejvid Hjum, Rasprava o ljudskoj prirodi, 1739–40",
+   "tags": [
+    "etika",
+    "argumenti"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Is–ought_problem"
+  },
+  "fil-lebdeci-covek": {
+   "topic": "filozofija",
+   "title": "Lebdeći čovek Ibn Sine",
+   "body": "Zamisli da nastaneš odjednom, u vazduhu, zatvorenih očiju i raširenih udova, bez ijednog dodira i zvuka. Ibn Sina tvrdi da bi i tada znao da postojiš, iako ništa ne bi znao o svom telu.\n\nIz toga zaključuje da sopstvo nije isto što i telo. Prigovor: možda samu tu svest ipak proizvodi mozak, samo to iznutra ne može da se primeti.",
+   "source": "Ibn Sina (Avicena), Knjiga lečenja, 11. vek",
+   "url": "https://en.wikipedia.org/wiki/Floating_man",
+   "tags": [
+    "svest",
+    "misaoni eksperiment",
+    "islamska filozofija"
+   ],
+   "added": "2026-12-31"
+  },
+  "fil-molino": {
+   "topic": "filozofija",
+   "title": "Da li oči prepoznaju ono što ruke znaju?",
+   "body": "Molino je pitao Džona Loka: ako čovek slep od rođenja progleda, hoće li pogledom razlikovati kocku od lopte koje poznaje dodirom? Posle tri veka, istraživači su to proverili kod ljudi kojima je operacija vratila vid. Odmah po njoj nisu umeli da povežu viđeno s opipanim.\n\nVeština se popravila za nekoliko dana. Neki kritičari smatraju da test ne rešava pitanje, jer je sveže progledalim očima teško da uopšte razaznaju oblike.",
+   "source": "R. Held i saradnici, Nature Neuroscience, 2011.",
+   "url": "https://en.wikipedia.org/wiki/Molyneux's_problem",
+   "tags": [
+    "opažanje",
+    "Molino",
+    "iskustvo"
+   ],
+   "added": "2026-12-30"
+  },
+  "fil-nozik": {
+   "topic": "filozofija",
+   "title": "Savršena simulacija: ući ili ne?",
+   "body": "Nozik zamišlja mašinu koja daje bilo koje iskustvo: uspeh, ljubav, avanturu. Dok traje, ne znaš da nije stvarno.\n\nAko ipak oklevaš, izgleda da ti nije važan samo osećaj. Hoćeš zaista da uradiš nešto i da budeš u dodiru sa stvarnošću. Kritičari odgovaraju da možda samo više volimo ono na šta smo navikli.",
+   "source": "Robert Nozik, Anarhija, država i utopija, 1974",
+   "tags": [
+    "sreća",
+    "misaoni eksperiment"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Experience_machine"
+  },
+  "fil-pecina": {
+   "topic": "filozofija",
+   "title": "Teži deo je povratak u pećinu",
+   "body": "Platonovi zatvorenici ceo život gledaju senke i misle da je to svet. Jedan izađe i vidi sunce.\n\nČesto se zaboravlja nastavak: kad se vrati, oči mu se ne snalaze u mraku, pa ga ostali ismevaju. Znanje može da udalji od ljudi kojima je potrebno, a obaveza da se vratiš ostaje.",
+   "source": "Platon, Država, VII knjiga",
+   "tags": [
+    "znanje",
+    "Platon"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave"
+  },
+  "fil-rols": {
+   "topic": "filozofija",
+   "title": "Piši pravila kao da ne znaš ko ćeš biti",
+   "body": "Rols predlaže test pravičnosti: biraj pravila društva iza „vela neznanja“, bez podatka o tome da li te čekaju bogatstvo, bolest, talenat ili život u manjini.\n\nKorisno je i u malom. Kada tim deli posao ili novac, pitaj da li je pravilo prihvatljivo i pre nego što saznaš koja uloga ti pripada.",
+   "source": "Džon Rols, Teorija pravde, 1971",
+   "tags": [
+    "pravda",
+    "odlučivanje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Original_position"
+  },
+  "fil-tezej": {
+   "topic": "filozofija",
+   "title": "Ako zameniš svaku dasku, je li to isti brod?",
+   "body": "Atinjani su čuvali Tezejev brod i menjali trule daske. Posle nekog vremena nijedna nije bila prvobitna. Hobs je dodao zaplet: šta ako neko od starih dasaka sastavi drugi brod?\n\nOdgovor zavisi od toga šta čini identitet: materijal, oblik ili neprekinuta istorija. Isto pitanje važi za tvoje telo, grad i organizaciju.",
+   "source": "Plutarh, Tezej; T. Hobs, De Corpore",
+   "tags": [
+    "identitet",
+    "misaoni eksperiment"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+  },
+  "film-ajkula": {
+   "topic": "filmovi",
+   "title": "Pokvarena ajkula je spasla film",
+   "body": "Mehanička ajkula se tokom snimanja stalno kvarila u slanoj vodi. Spilberg je zato morao da je nagovesti: muzikom, pogledom ispod površine, buretom koje tone.\n\nIspalo je strašnije, jer publika sama dopuni ono što ne vidi. Ograničenje ponekad izbaci najočiglednije rešenje i otvori bolje.",
+   "source": "Stiven Spilberg, Ajkula, 1975",
+   "tags": [
+    "kreativnost",
+    "ograničenja"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Jaws_(film)"
+  },
+  "film-dvanaest": {
+   "topic": "filmovi",
+   "title": "Soba koja se polako smanjuje",
+   "body": "„Dvanaest gnevnih ljudi“ se skoro ceo odvija u jednoj prostoriji. Lumet je tokom filma spuštao kameru i koristio sve duže objektive, pa zidovi deluju bliže, a na kraju se vidi i plafon.\n\nNapetost osetiš pre nego što shvatiš zašto. Pri sledećem gledanju prati samo kameru.",
+   "source": "Sidni Lumet, 12 Angry Men, 1957, i knjiga Making Movies",
+   "tags": [
+    "režija",
+    "kritičko mišljenje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/12_Angry_Men"
+  },
+  "film-ko-to-tamo": {
+   "topic": "filmovi",
+   "title": "Cela zemlja u jednom autobusu",
+   "body": "U „Ko to tamo peva“ šarolika grupa putuje ka Beogradu 5. aprila 1941, dan pre bombardovanja. Putnici se svađaju oko sitnica i traže krivca među najslabijima.\n\nMi znamo šta ih čeka, oni ne. Zato je svaka šala smešna i pomalo jeziva.",
+   "source": "Slobodan Šijan, scenario Dušan Kovačević, 1980",
+   "tags": [
+    "domaći film",
+    "komedija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://sr.wikipedia.org/sr-latn/Ко_то_тамо_пева"
+  },
+  "film-krupni-plan": {
+   "topic": "filmovi",
+   "title": "Film u kome varalica igra samog sebe",
+   "body": "Siromašni ljubitelj filma u Teheranu predstavio se jednoj porodici kao reditelj Mohsen Mahmalbaf. Abas Kijarostami je o tom slučaju snimio „Krupni plan“, a stvarni učesnici u njemu igraju sami sebe.\n\nSnimci sa suđenja i ponovo odigrani prizori mešaju se tako da stalno pitaš šta je dokument, a šta režija. Gledaj i zašto neko poželi tuđe ime.",
+   "source": "Abas Kijarostami, Close-Up, 1990.",
+   "url": "https://www.criterion.com/films/1092-close-up",
+   "tags": [
+    "Iran",
+    "dokumentarno i igrano"
+   ],
+   "added": "2026-12-31"
+  },
+  "film-kuljesov": {
+   "topic": "filmovi",
+   "title": "Glumac nije promenio izraz, ti jesi",
+   "body": "Kulješov je isti kadar bezizražajnog lica spojio sa tanjirom supe, kovčegom i ženom. Prema predanju, publika je hvalila glumca: gladan je, tužan, zaljubljen.\n\nZnačenje nastaje u spoju dva kadra. Isto rade naslov iznad fotografije i muzika ispod snimka.",
+   "source": "Lav Kulješov, eksperiment s montažom, oko 1920.",
+   "tags": [
+    "montaža",
+    "opažanje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Kuleshov_effect"
+  },
+  "film-la-zete": {
+   "topic": "filmovi",
+   "title": "Film sastavljen gotovo samo od fotografija",
+   "body": "Kratki naučnofantastični film La Jetée priča o putovanju kroz vreme nizom nepokretnih fotografija, uz glas naratora. Samo u jednom kratkom trenutku slika zaista oživi kao filmski snimak.\n\nBaš zato taj trenutak deluje tako snažno. Pri gledanju obrati pažnju koliko pokreta um sam dodaje između dve slike, uz pomoć zvuka i ritma montaže.",
+   "source": "Kris Marker, La Jetée, 1962.",
+   "url": "https://en.wikipedia.org/wiki/La_Jetée",
+   "tags": [
+    "Kris Marker",
+    "montaža",
+    "kratki film"
+   ],
+   "added": "2026-12-30"
+  },
+  "film-ozu": {
+   "topic": "filmovi",
+   "title": "Film koji te uči da usporiš",
+   "body": "U „Tokijskoj priči“ stari roditelji posete zauzetu decu. Nema velikih svađa. Ozu drži kameru nisko i mirno, a između scena pokazuje dimnjake, hodnike i prazne sobe.\n\nTi kadrovi daju vreme da se osećanje slegne. Probaj da ga gledaš bez telefona u ruci.",
+   "source": "Jasudžiro Ozu, Tokijska priča, 1953",
+   "tags": [
+    "Japan",
+    "sporost"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Tokyo_Story"
+  },
+  "film-rasomon": {
+   "topic": "filmovi",
+   "title": "Četiri svedoka, nijedna sigurna istina",
+   "body": "U „Rašomonu“ se isti zločin priča četiri puta i svaka verzija se kosi sa ostalima. Kurosava ne otkriva koja je tačna.\n\nZanimljivo je u čemu se razlikuju: svako priča tako da sačuva sliku o sebi. Gledaj ga kao film o sećanju i ponosu, a ne kao krimić.",
+   "source": "Akira Kurosava, Rašomon, 1950",
+   "tags": [
+    "Japan",
+    "istina"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Rashomon"
+  },
+  "geo-cirkon": {
+   "topic": "geologija",
+   "title": "Najstariji svedok stane na vrh igle",
+   "body": "Zrna cirkona iz Džek Hilsa u Australiji stara su do oko 4,4 milijarde godina, starija od bilo koje poznate stene u kojoj su nastala.\n\nNjihovi izotopi kiseonika ukazuju na to da je tečna voda možda postojala već tada. Stena je nestala, a mineral je sačuvao podatak.",
+   "source": "S. Wilde i saradnici, Nature, 2001",
+   "tags": [
+    "geohronologija",
+    "rana Zemlja"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Hadean_zircon"
+  },
+  "geo-iridijum": {
+   "topic": "geologija",
+   "title": "Centimetar gline protiv dinosaurusa",
+   "body": "U tankom sloju gline na granici krede i paleogena ima neobično mnogo iridijuma, elementa retkog u Zemljinoj kori, a češćeg u asteroidima.\n\nTim Luisa i Voltera Alvareza je iz toga 1980. zaključio da je udarilo veliko telo. Krater Čiksulub je povezan s tim događajem tek oko deset godina kasnije. Hipoteza je predvidela trag koji još niko nije prepoznao.",
+   "source": "L. Alvarez i saradnici, Science, 1980",
+   "tags": [
+    "izumiranje",
+    "geohemija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Alvarez_hypothesis"
+  },
+  "geo-jadarit": {
+   "topic": "geologija",
+   "title": "Jadarit: mineral sa skoro filmskom formulom",
+   "body": "Jadarit je otkriven u jezgru bušotine kod Loznice 2004. i sadrži i litijum i bor. Priznat je kao nov mineral 2006.\n\nIste godine je u filmu „Superman se vraća“ na kutiji kriptonita pisao vrlo sličan sastav: natrijum-litijum-bor-silikat-hidroksid, uz fluor. Pravi jadarit fluor nema, a nije ni zelen.",
+   "source": "Jadarit, LiNaSiB₃O₇(OH), Jadarski basen",
+   "tags": [
+    "Srbija",
+    "mineralogija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Jadarite"
+  },
+  "geo-mesinijan": {
+   "topic": "geologija",
+   "title": "Kada je Sredozemno more skoro presušilo",
+   "body": "Pre oko 5,97 do 5,33 miliona godina veza sa Atlantikom se suzila i povremeno prekidala. Isparavanje je ostavilo so i gips, mestimično debele preko kilometra.\n\nKoliko je nivo mora tačno pao i koliko se brzo bazen ponovo napunio, i dalje je predmet rasprave.",
+   "source": "Mesinijska kriza saliniteta; K. Hsü i saradnici, od 1973.",
+   "tags": [
+    "evaporiti",
+    "Sredozemlje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Messinian_salinity_crisis"
+  },
+  "geo-naica": {
+   "topic": "geologija",
+   "title": "Naika: kristal koji raste milimetar u 2000 godina",
+   "body": "Kristali gipsa u rudniku Naika u Meksiku dugi su i do desetak metara. U vodi iz rudnika, na 55 °C, izmerena je brzina rasta od koje bi za jedan milimetar trebalo više od dve hiljade godina.\n\nTajna je u vrlo stabilnim uslovima blizu ravnoteže anhidrita i gipsa. Za džinovske kristale nije potrebna bujica materijala, već ogromno strpljenje i malo novih jezgara.",
+   "source": "Van Driessche i saradnici, PNAS, 2011.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101",
+   "tags": [
+    "minerali",
+    "gips",
+    "Meksiko"
+   ],
+   "added": "2026-12-31"
+  },
+  "geo-oklo": {
+   "topic": "geologija",
+   "title": "Nuklearni reaktor koji je radio bez ljudi",
+   "body": "Godine 1972. u uranijumu iz Gabona falilo je malo izotopa 235: 0,7171 umesto 0,7202 odsto. Trag je vodio do ležišta Oklo, gde se pre oko dve milijarde godina sama pokrenula lančana reakcija.\n\nPodzemna voda je usporavala neutrone, a tada je udeo uranijuma-235 bio mnogo veći nego danas. Sitno odstupanje u merenju ponekad krije celu geološku priču.",
+   "source": "Francuska rutinska analiza uranijuma, 1972; IAEA",
+   "url": "https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor",
+   "tags": [
+    "uranijum",
+    "izotopi",
+    "Gabon"
+   ],
+   "added": "2026-12-30"
+  },
+  "geo-porfiri": {
+   "topic": "geologija",
+   "title": "Siromašna ruda hrani svet bakrom",
+   "body": "Porfirska ležišta često imaju manje od 1% bakra, a ipak daju skoro tri četvrtine svetskog bakra.\n\nPresuđuje količina: stotine miliona tona rude oko jedne intruzije mogu da se kopaju masovno i jeftino. Bogata žila od nekoliko metara retko može to da nadmaši.",
+   "source": "R. Sillitoe, Porphyry Copper Systems, Economic Geology, 2010",
+   "tags": [
+    "bakar",
+    "ležišta"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Porphyry_copper_deposit"
+  },
+  "geo-siccar": {
+   "topic": "geologija",
+   "title": "Stena koja je pokazala duboko vreme",
+   "body": "Na Sikar Pointu u Škotskoj gotovo uspravni slojevi leže ispod blago nagnutih. Džejms Haton je 1788. shvatio šta to znači: sedimenti su se nataložili, očvrsli, nagnuli, erodovali, pa je preko njih počelo novo taloženje.\n\nJedna granica između dve stene krije desetine miliona godina kojih u zapisu nema.",
+   "source": "Haton i Plejfer, poseta Sikar Pointu, 1788",
+   "tags": [
+    "stratigrafija",
+    "diskordancija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Siccar_Point"
+  },
+  "ggr-cerknica": {
+   "topic": "geografija",
+   "title": "Jezero koje dolazi i odlazi",
+   "body": "Cerkniško jezero u Sloveniji leži na kraškom polju i menja veličinu s vodom: obično zauzima oko 26 kvadratnih kilometara, a može i 38. Voda mu otiče kroz ponore i podzemne kanale.\n\nValvasor je 1687. objašnjenje poslao Kraljevskom društvu u Londonu, a dve godine kasnije razradio ga je sistemom podzemnih jezera i sifona. Kad gledaš kartu takvog kraja, proveri u koje doba godine je snimljen.",
+   "source": "J. V. Valvasor, Philosophical Transactions, 1687.",
+   "url": "https://en.wikipedia.org/wiki/Lake_Cerknica",
+   "tags": [
+    "kras",
+    "Slovenija",
+    "hidrologija"
+   ],
+   "added": "2026-12-30"
+  },
+  "ggr-cimboraso": {
+   "topic": "geografija",
+   "title": "Vrh najdalji od središta Zemlje",
+   "body": "Everest je najviši iznad nivoa mora, ali Zemlja je ispupčena na ekvatoru. Zato je vrh Čimborasa u Ekvadoru, visok oko 6.263 m, najdalji od Zemljinog središta, za oko dva kilometra dalji od Everesta.\n\nA od podnožja do vrha viša je Mauna Kea, čiji je veći deo pod morem. „Najviši“ zavisi od toga odakle meriš.",
+   "source": "Oblik Zemlje i nadmorske visine",
+   "tags": [
+    "planine",
+    "merenje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Chimborazo"
+  },
+  "ggr-diomedi": {
+   "topic": "geografija",
+   "title": "Ostrva na kojima se vidi sutrašnji dan",
+   "body": "Veliki i Mali Diomed u Beringovom moreuzu razdvaja manje od četiri kilometra. Između njih prolaze državna granica Rusije i SAD i datumska granica. Zimi je Veliki Diomed 21 sat ispred Malog.\n\nKada noćas tamo na ruskoj strani već bude 1. januar, preko puta će još dugo trajati 31. decembar. Vreme na satu je dogovor, ucrtan preko geografije.",
+   "source": "Diomedska ostrva, Beringov moreuz; USGS",
+   "url": "https://en.wikipedia.org/wiki/Diomede_Islands",
+   "tags": [
+    "vremenske zone",
+    "Nova godina"
+   ],
+   "added": "2026-12-31"
+  },
+  "ggr-merkator": {
+   "topic": "geografija",
+   "title": "Grenland nije velik kao Afrika",
+   "body": "Na Merkatorovoj karti izgledaju slično, a Afrika je oko 14 puta veća: 30 miliona km² prema 2,2 miliona.\n\nKarta nije pogrešna, samo rešava drugi zadatak. Čuva uglove, što je pomoralo moreplovcima da drže kurs, a cenu plaća površinama. Za svaku kartu pitaj šta je morala da žrtvuje.",
+   "source": "Merkatorova projekcija, 1569",
+   "tags": [
+    "karte",
+    "projekcije"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Mercator_projection"
+  },
+  "ggr-nemo": {
+   "topic": "geografija",
+   "title": "Mesto gde su najbliži ljudi astronauti",
+   "body": "Tačka Nemo u južnom Pacifiku udaljena je oko 2.700 km od najbližeg kopna. Kada Međunarodna svemirska stanica preleti iznad nje, posada je na samo oko 400 km.\n\nZbog te izolovanosti se u širu oblast obaraju stare letelice. Tu je 2001. završila i stanica Mir.",
+   "source": "Okeanski pol nepristupačnosti",
+   "tags": [
+    "okean",
+    "svemir"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+  },
+  "ggr-nerodimka": {
+   "topic": "geografija",
+   "title": "Reka koja teče u dva mora",
+   "body": "Nerodimka se kod Uroševca račva. Jedan krak ide ka Sitnici, Ibru i Dunavu, sve do Crnog mora. Drugi ide ka Lepencu i Vardaru, do Egejskog.\n\nTakva pojava se zove bifurkacija i retka je. Najpoznatiji veliki primer je Kasikijare u Južnoj Americi, koji povezuje slivove Orinoka i Amazona.",
+   "source": "Bifurkacija Nerodimke, Kosovo",
+   "tags": [
+    "reke",
+    "Balkan"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Nerodime_(river)"
+  },
+  "ggr-obala": {
+   "topic": "geografija",
+   "title": "Koliko je duga obala? Zavisi od lenjira",
+   "body": "Meri obalu Britanije lenjirom od 100 km, pa od 1 km. Drugi rezultat je znatno veći, jer hvata više zaliva i rtova. Kraći lenjir daje još dužu obalu.\n\nZato poređenje dužina obala ima smisla samo ako su merene u istoj razmeri. Isto važi za rasede, reke i granice.",
+   "source": "B. Mandelbrot, Science, 1967",
+   "tags": [
+    "fraktali",
+    "merenje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Coastline_paradox"
+  },
+  "ggr-sahara": {
+   "topic": "geografija",
+   "title": "Sahara đubri Amazoniju",
+   "body": "Vetar svake godine prenese preko Atlantika desetine miliona tona saharske prašine do Amazonije. Sa njom stiže oko 22.000 tona fosfora, približno koliko prašuma izgubi spiranjem.\n\nDeo potiče iz Bodele, dna nekadašnjeg jezera u Čadu. Pustinja hrani prašumu na drugom kontinentu.",
+   "source": "H. Yu i saradnici, Geophysical Research Letters, 2015",
+   "tags": [
+    "klima",
+    "ciklusi"
+   ],
+   "added": "2026-12-30",
+   "url": "https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants"
+  },
+  "ist-1177": {
+   "topic": "istorija",
+   "title": "Slom prve globalizacije",
+   "body": "Oko 1200. p. n. e. za nekoliko decenija propadaju ili slabe Hetiti, mikenske palate, Ugarit i drugi centri povezani trgovinom bakrom i kalajem.\n\nEpigrafi krive „narode s mora“, ali Klajn opisuje splet: suša, glad, zemljotresi, ratovi i prekid trgovine. Mreža koja je donosila bogatstvo prenosila je i krizu.",
+   "source": "Erik Klajn, 1177 B.C.: The Year Civilization Collapsed, 2014",
+   "tags": [
+    "bronzano doba",
+    "sistemi"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/1177_B.C.:_The_Year_Civilization_Collapsed"
+  },
+  "ist-antikitera": {
+   "topic": "istorija",
+   "title": "Računar iz antičkog brodoloma",
+   "body": "Ronioci su 1901. kod Antikitere izvadili zarđalu grudu bronze. Snimanje je kasnije otkrilo desetine zupčanika: uređaj je pratio kretanje Sunca i Meseca i predviđao pomračenja.\n\nSličnu složenost zupčanika ponovo srećemo tek u srednjovekovnim astronomskim satovima. Znanje može i da se izgubi.",
+   "source": "Mehanizam sa Antikitere, oko 2–1. vek p. n. e.",
+   "tags": [
+    "tehnologija",
+    "antika"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+  },
+  "ist-belovode": {
+   "topic": "istorija",
+   "title": "Topljenje bakra u Srbiji pre 7.000 godina",
+   "body": "Na Belovodama kod Petrovca na Mlavi nađeni su tragovi topljenja bakra stari oko 7.000 godina. To je među najstarijim pouzdano datiranim dokazima te veštine na svetu.\n\nVinčanska kultura je rudu pretvarala u metal mnogo pre prvih faraona, a nalaz podržava ideju da je metalurgija nastala na više mesta nezavisno.",
+   "source": "M. Radivojević i saradnici, Journal of Archaeological Science, 2010",
+   "tags": [
+    "Vinča",
+    "metalurgija",
+    "Srbija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/research-directory/material-worlds/rise-metallurgy-eurasia"
+  },
+  "ist-dubrovnik-karantin": {
+   "topic": "istorija",
+   "title": "Dubrovnik je čekanje pretvorio u zakon",
+   "body": "Kuga je stizala brodovima i karavanima, a Dubrovnik je živeo od trgovine. Veliko veće je 1377. odlučilo da oni koji dolaze iz zaraženih krajeva pre ulaska u grad provedu 30 dana u izolaciji. Rok je kasnije produžen na 40 dana, odakle naziv karantin.\n\nDubrovačka odluka smatra se prvim zakonom te vrste. Nisu znali uzročnika bolesti, ali su razumeli da vreme može da posluži kao filter.",
+   "source": "Odluka Velikog veća Dubrovnika, 27. jul 1377.",
+   "url": "https://www.history.com/articles/quarantine-black-death-medieval",
+   "tags": [
+    "Dubrovnik",
+    "kuga",
+    "karantin"
+   ],
+   "added": "2026-12-30"
+  },
+  "ist-kalendar-1919": {
+   "topic": "istorija",
+   "title": "Januar u kome je posle 14. došao 28.",
+   "body": "Srbija je u novu državu ušla s julijanskim kalendarom. Početkom 1919. Kraljevina SHS prešla je na gregorijanski, pa je posle 14. januara odmah osvanuo 28. januar. Trinaest datuma jednostavno nije postojalo.\n\nCrkva je zadržala stari kalendar, otuda Nova godina 13. januara. Kad čitaš srpski datum pre 1919, proveri po kom je kalendaru zapisan.",
+   "source": "Zakon o izjednačavanju starog i novog kalendara, 1919.",
+   "url": "https://en.wikipedia.org/wiki/List_of_adoption_dates_of_the_Gregorian_calendar_by_country",
+   "tags": [
+    "kalendar",
+    "Srbija",
+    "1919"
+   ],
+   "added": "2026-12-31"
+  },
+  "ist-karington": {
+   "topic": "istorija",
+   "title": "Kada je telegraf radio bez baterija",
+   "body": "Početkom septembra 1859. snažna solarna oluja izazvala je polarnu svetlost sve do tropskih širina. Neki telegrafisti su isključili baterije i slali poruke samo na struju koju je oluja stvorila u žicama.\n\nDanas od dugih provodnika zavisimo mnogo više nego tada, pre svega u elektromreži.",
+   "source": "Karingtonov događaj, 1–2. septembar 1859.",
+   "tags": [
+    "Sunce",
+    "tehnologija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Carrington_Event"
+  },
+  "ist-semelvajs": {
+   "topic": "istorija",
+   "title": "Dobar podatak nije dovoljan",
+   "body": "Ignac Semelvajs je 1847. u Beču uveo pranje ruku hlornim rastvorom i smrtnost porodilja je naglo pala. Mnoge kolege ga ipak nisu prihvatile.\n\nNije imao teoriju koja objašnjava zašto to radi, a zaključak je značio da lekari prenose smrt. Dokaz lakše prolazi uz mehanizam i način da ljudi sačuvaju obraz.",
+   "source": "I. Semelvajs, Bečka opšta bolnica, 1847",
+   "tags": [
+    "medicina",
+    "ubeđivanje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+  },
+  "ist-tambora": {
+   "topic": "istorija",
+   "title": "Vulkan koji je pomogao Frankenštajnu",
+   "body": "Tambora u Indoneziji eruptirala je u aprilu 1815. Sledeće godine su Evropa i Severna Amerika imale hladno leto, propale useve i glad.\n\nMeri Šeli je kišno leto 1816. provela kraj Ženevskog jezera. Zatvoreno društvo se takmičilo u strašnim pričama i tako je počeo „Frankenštajn“.",
+   "source": "Erupcija Tambore, 1815, i „godina bez leta“, 1816",
+   "tags": [
+    "vulkani",
+    "književnost"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+  },
+  "knj-borhes": {
+   "topic": "knjige",
+   "title": "Biblioteka u kojoj je sve, pa nema ničega",
+   "body": "Borhes zamišlja biblioteku sa svim mogućim knjigama određene dužine. Negde u njoj je istina o svemu, ali i bezbroj njenih lažnih verzija.\n\nPriča je kratka, a danas deluje poznato: kada je dostupno sve, najvrednije postaje umeće da se izabere.",
+   "source": "Horhe Luis Borhes, Vavilonska biblioteka, 1941",
+   "tags": [
+    "informacije",
+    "kratka priča"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel"
+  },
+  "knj-cuprija": {
+   "topic": "knjige",
+   "title": "Glavni junak je most",
+   "body": "U „Na Drini ćuprija“ ljudi dolaze i odlaze kroz oko četiri veka, a most ostaje. Carstva se smenjuju, a na kapiji se i dalje sedi, priča i pije kafa.\n\nAndrić tako menja razmeru: ono što je pojedincu ceo život, gradu je jedno poglavlje.",
+   "source": "Ivo Andrić, Na Drini ćuprija, 1945",
+   "tags": [
+    "domaća književnost",
+    "vreme"
+   ],
+   "added": "2026-12-30",
+   "url": "https://sr.wikipedia.org/sr-latn/На_Дрини_ћуприја"
+  },
+  "knj-dervis": {
+   "topic": "knjige",
+   "title": "Šta kad pravda pokuca na mirna vrata",
+   "body": "Ahmed Nurudin živi povučeno i sigurno u veri, sve dok mu brat ne bude uhapšen. Tada mora da bira između mira i postupka.\n\nSelimović prati kako se čovek koji traži pravdu menja kada i sam dobije vlast. Pitanje ostaje otvoreno: može li se ući u borbu i izaći isti?",
+   "source": "Meša Selimović, Derviš i smrt, 1966",
+   "tags": [
+    "domaća književnost",
+    "moć"
+   ],
+   "added": "2026-12-30",
+   "url": "https://sr.wikipedia.org/sr-latn/Дервиш_и_смрт"
+  },
+  "knj-enciklopedija-mrtvih": {
+   "topic": "knjige",
+   "title": "Enciklopedija za one kojih nema u drugima",
+   "body": "U naslovnoj priči Kišove zbirke pripovedačica noću u Kraljevskoj biblioteci u Švedskoj nailazi na enciklopediju s jednim uslovom: u nju ulaze samo oni kojih nema ni u jednoj drugoj. Tu čita o životu svog oca.\n\nSitnice tu dobijaju težinu koju istorija obično daje bitkama i vladarima. Probaj da zapišeš tri detalja o nekom bliskom koje nijedan arhiv ne čuva.",
+   "source": "Danilo Kiš, Enciklopedija mrtvih, 1983.",
+   "url": "https://sr.wikipedia.org/sr-latn/Енциклопедија_мртвих",
+   "tags": [
+    "Kiš",
+    "pamćenje",
+    "priča"
+   ],
+   "added": "2026-12-30"
+  },
+  "knj-frankl": {
+   "topic": "knjige",
+   "title": "Smisao se nalazi, ne čeka",
+   "body": "Psihijatar Viktor Frankl preživeo je nacističke logore. Zapisao je da čoveku mogu oduzeti gotovo sve, ali ne i izbor stava prema onome što ga snađe.\n\nSmisao je tražio na tri mesta: u delu koje stvaramo, u ljubavi i doživljaju i u držanju pred patnjom koja ne može da se izbegne.",
+   "source": "Viktor Frankl, Zašto se niste ubili, 1946",
+   "tags": [
+    "smisao",
+    "psihologija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Man's_Search_for_Meaning"
+  },
+  "knj-ivan-iljic": {
+   "topic": "knjige",
+   "title": "Život kakav se očekivao",
+   "body": "Ivan Iljič je imao pristojnu karijeru, pristojan stan i pristojan brak. Tek kad se ozbiljno razboli, zapita se da li je živeo kako je trebalo ili samo kako se očekivalo.\n\nTolstojeva pripovetka može da se pročita za jedno popodne. Pitanje vredi postaviti dok ima vremena za izmenu.",
+   "source": "Lav Tolstoj, Smrt Ivana Iljiča, 1886",
+   "tags": [
+    "klasici",
+    "smrtnost"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/The_Death_of_Ivan_Ilyich"
+  },
+  "knj-kalvino": {
+   "topic": "knjige",
+   "title": "Pedeset pet gradova, a možda jedan",
+   "body": "Marko Polo priča Kublaj-kanu o neobičnim gradovima: na stubovima, od cevi, od uspomena. Kasnije nagovesti da u svakom opisuje i Veneciju.\n\nPoglavlja imaju stranicu ili dve. Čitaj po jedno uveče i pitaj se koji grad nosiš sa sobom kada opisuješ sve ostale.",
+   "source": "Italo Kalvino, Nevidljivi gradovi, 1972",
+   "tags": [
+    "gradovi",
+    "kratke forme"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Invisible_Cities"
+  },
+  "knj-periodni-sistem": {
+   "topic": "knjige",
+   "title": "Život ispričan hemijskim elementima",
+   "body": "Primo Levi, hemičar i preživeli logoraš, dao je svakom poglavlju „Periodnog sistema“ ime po jednom elementu. Kroz njih prolaze porodica, laboratorija, rat i posao. Kraljevska institucija u Londonu 2006. izglasala ga je za najbolju naučnu knjigu.\n\nPoslednje poglavlje prati jedan atom ugljenika. Probaj isto s atomom kalcijuma iz krečnjaka: kuda je sve mogao da prođe?",
+   "source": "Primo Levi, Il sistema periodico, 1975.",
+   "url": "https://en.wikipedia.org/wiki/The_Periodic_Table_(short_story_collection)",
+   "tags": [
+    "hemija",
+    "memoari",
+    "Italija"
+   ],
+   "added": "2026-12-31"
+  },
+  "krit-246": {
+   "topic": "kriticko",
+   "title": "Traži primer koji te ruši",
+   "body": "Niz 2, 4, 6 prati neko pravilo. Ljudi obično pomisle „parni brojevi“, pa probaju 8, 10, 12 i dobiju „da“. Pravilo je, međutim, samo „rastući brojevi“.\n\nPotvrde su se nizale, a greška je ostala skrivena. Niz 1, 2, 3 bi je otkrio odmah. Pitaj kako bi izgledao dokaz da grešiš, pa traži baš to.",
+   "source": "Piter Vejson, 1960",
+   "tags": [
+    "pristrasnost potvrđivanja",
+    "hipoteze"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Confirmation_bias"
+  },
+  "krit-avioni": {
+   "topic": "kriticko",
+   "title": "Gledaj avione koji se nisu vratili",
+   "body": "U Drugom svetskom ratu trebalo je odlučiti gde ojačati bombardere. Na avionima koji su se vratili rupe su bile po krilima i trupu. Abraham Vald je zaključio da pažnja treba da ide na delove bez rupa: avioni pogođeni tamo nisu stigli kući.\n\nKada čitaš savete uspešnih, pitaj gde su oni koji su radili isto i propali.",
+   "source": "A. Vald, Statistical Research Group, 1943",
+   "tags": [
+    "pristrasnost preživelih",
+    "statistika"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+  },
+  "krit-berkli": {
+   "topic": "kriticko",
+   "title": "Berkli: zbir kaže jedno, odseci drugo",
+   "body": "Na postdiplomske studije Berklija 1973. primljeno je 44% prijavljenih muškaraca i 35% žena. Po odsecima pristrasnost protiv žena uglavnom nestaje: one su se češće prijavljivale tamo gde je svima teže upasti.\n\nTo je Simpsonov paradoks. Pre zaključka rastavi zbir na grupe, ali pitaj i zašto su grupe takve, jer nepravda može biti korak ranije.",
+   "source": "Bickel, Hammel i O'Connell, Science, 1975.",
+   "url": "https://www2.math.upenn.edu/~kazdan/210/notes-misc/GradAdmit.html",
+   "tags": [
+    "statistika",
+    "Simpsonov paradoks"
+   ],
+   "added": "2026-12-31"
+  },
+  "krit-gudhart": {
+   "topic": "kriticko",
+   "title": "Kada mera postane cilj, prestaje da meri",
+   "body": "Ako školu ocenjuješ samo po testu, učiće se za test. Ako istraživanje ocenjuješ po metrima bušenja, dobićeš metre, a ne nužno odgovore.\n\nOdbrana: koristi više mera, povremeno ih menjaj i redovno pitaj da li brojka još prati ono do čega ti je stalo.",
+   "source": "Gudhartov zakon, 1975; poznata formulacija M. Stratern, 1997",
+   "tags": [
+    "merenje",
+    "podsticaji"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Goodhart's_law"
+  },
+  "krit-ograda": {
+   "topic": "kriticko",
+   "title": "Ne ruši ogradu dok ne znaš čemu služi",
+   "body": "Česterton opisuje ogradu preko puta. Jedan reformator kaže: „Ne vidim svrhu, uklonimo je.“ Pametniji odgovara: „Ako ne vidiš svrhu, ne dam ti da je ukloniš. Saznaj je, pa se vrati.“\n\nTo nije odbrana svakog starog pravila. Kad saznaš razlog, možda vidiš da više ne važi i tada rušiš bez iznenađenja.",
+   "source": "G. K. Česterton, The Thing, 1929",
+   "tags": [
+    "odlučivanje",
+    "promene"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/G._K._Chesterton#Chesterton's_Fence"
+  },
+  "krit-osnovna-stopa": {
+   "topic": "kriticko",
+   "title": "Tačan test, a verovatno pogrešan rezultat",
+   "body": "Bolest ima 1 od 1.000 ljudi. Test otkriva sve bolesne, ali greši kod 5% zdravih. Rezultat ti je pozitivan. Kolika je šansa da zaista imaš bolest?\n\nOko 2%. Na 1.000 ljudi dođe jedna bolesna osoba i oko 50 lažno pozitivnih. Pre nego što oceniš dokaz, pitaj koliko je pojava uopšte česta.",
+   "source": "Klasičan zadatak o osnovnoj stopi; Casscells i saradnici, 1978",
+   "tags": [
+    "verovatnoća",
+    "Bajes"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Base_rate_fallacy"
+  },
+  "krit-pametni-hans": {
+   "topic": "kriticko",
+   "title": "Konj koji je čitao lice ispitivača",
+   "body": "Konj Hans je kopitom „računao“ i publika je bila ubeđena. Psiholog Oskar Pfungst je otkrio da uspeva kad vidi nekoga ko zna odgovor: ispitivač bi se nesvesno pomerio kad udarci stignu do tačnog broja. Kad Hans nije video ispitivača, pogodaka gotovo da nije bilo.\n\nZato se koristi slepo testiranje. Ako znaš šta očekuješ, možeš to i nenamerno da došapneš.",
+   "source": "Oskar Pfungst, Clever Hans, 1907.",
+   "url": "https://en.wikipedia.org/wiki/Clever_Hans",
+   "tags": [
+    "pristrasnost",
+    "slepi test",
+    "eksperiment"
+   ],
+   "added": "2026-12-30"
+  },
+  "krit-regresija": {
+   "topic": "kriticko",
+   "title": "Zašto izgleda da grdnja pomaže",
+   "body": "Instruktori letenja su primetili da posle pohvale sledi lošiji let, a posle grdnje bolji. Kaneman je video drugo objašnjenje: izuzetno dobar ili loš let delom je sreća, pa je sledeći obično bliži proseku.\n\nPre nego što zaključiš da je mera uspela, pitaj da li bi se stanje popravilo i bez nje.",
+   "source": "Danijel Kaneman, Misliti, brzo i sporo, 2011",
+   "tags": [
+    "regresija ka proseku",
+    "uzročnost"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+  },
+  "moz-ciscenje-sna": {
+   "topic": "mozak",
+   "title": "Da li san zaista pere mozak?",
+   "body": "Popularna ideja kaže da mozak u snu pojačano ispira otpadne materije. Tim sa Imperijal koledža 2024. ubrizgao je miševima fluorescentnu boju u mozak i izmerio suprotno: u snu je uklanjanje bilo oko 30% sporije.\n\nAutori prvobitne hipoteze osporavaju metod, pa spor nije rešen. Ni jedno ni drugo ne znači da je san manje važan, samo da objašnjenje još nije sigurno.",
+   "source": "Miao i saradnici, Nature Neuroscience, 2024.",
+   "url": "https://www.imperial.ac.uk/news/253273/scientists-find-sleep-clear-brain-toxins/",
+   "tags": [
+    "san",
+    "sporna pitanja"
+   ],
+   "added": "2026-12-31"
+  },
+  "moz-lutanje": {
+   "topic": "mozak",
+   "title": "Mozak ne staje kad ništa ne radiš",
+   "body": "Kada nemaš zadatak, grupa oblasti u mozgu postaje aktivnija. Povezuje se sa sećanjem, zamišljanjem budućnosti i mislima o sebi i drugima.\n\nAko svaku pauzu popuni telefon, tom lutanju ostaje manje mesta. Ostavi jednu kratku pauzu dnevno praznu.",
+   "source": "M. Rejkl i saradnici, PNAS, 2001",
+   "tags": [
+    "dosada",
+    "odmor"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Default_mode_network"
+  },
+  "moz-prisecanje": {
+   "topic": "mozak",
+   "title": "Zatvori knjigu da više zapamtiš",
+   "body": "Studenti su tekst čitali više puta ili su ga pročitali pa pokušali da ga se sete. Posle pet minuta bolje je prošlo ponovno čitanje. Posle nedelju dana pobedilo je prisećanje.\n\nProbaj odmah: skloni pogled i reci svojim rečima jednu današnju karticu.",
+   "source": "H. Rediger i Dž. Karpik, Psychological Science, 2006",
+   "tags": [
+    "učenje",
+    "pamćenje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Testing_effect"
+  },
+  "moz-setnja": {
+   "topic": "mozak",
+   "title": "Šetnja među drvećem i misli koje se vrte",
+   "body": "U jednoj studiji ljudi su šetali 90 minuta kroz prirodu ili pored prometnog puta. Posle prirode su prijavili manje vrćenja istih negativnih misli, a posle puta nije bilo takve promene.\n\nUzorak je bio mali, pa to nije lek. Ipak je jeftin ogled koji možeš da ponoviš na sebi.",
+   "source": "G. Bratman i saradnici, PNAS, 2015",
+   "tags": [
+    "priroda",
+    "odmor"
+   ],
+   "added": "2026-12-30",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4507237"
+  },
+  "moz-taksisti": {
+   "topic": "mozak",
+   "title": "Londonske ulice menjaju hipokampus",
+   "body": "Budući londonski taksisti godinama uče raspored ulica. Istraživači su im snimali mozak pre i posle obuke: kod onih koji su položili ispit povećala se siva masa u zadnjem delu hipokampusa, važnom za snalaženje u prostoru.\n\nOd 79 kandidata položilo je 39, pa ovo nije recept za svaku glavu. Ranija istraživanja ukazuju i na moguću cenu: taksisti su slabije prolazili na nekim drugim testovima pamćenja.",
+   "source": "K. Woollett i E. Maguire, Current Biology, 2011.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3268356",
+   "tags": [
+    "hipokampus",
+    "učenje",
+    "navigacija"
+   ],
+   "added": "2026-12-30"
+  },
+  "moz-telefon": {
+   "topic": "mozak",
+   "title": "Telefon u drugoj sobi",
+   "body": "U studiji iz 2017. ljudi su bolje rešavali zadatke kada im je telefon bio u drugoj sobi nego kada je ležao na stolu, iako ga nisu koristili. Kasnija ponavljanja dala su mešovite rezultate.\n\nBez obzira na taj efekat, udaljen telefon teže uzimaš iz navike. Probaj jedan sat večeras.",
+   "source": "A. Vord i saradnici, Journal of the Association for Consumer Research, 2017",
+   "tags": [
+    "telefon",
+    "navike"
+   ],
+   "added": "2026-12-30",
+   "url": "https://www.bps.org.uk/research-digest/revisiting-brain-drain-effect"
+  },
+  "moz-zaboravljanje": {
+   "topic": "mozak",
+   "title": "Zaboravljanje je najbrže na početku",
+   "body": "Ebinghaus je na sebi merio koliko pamti besmislene slogove. Najviše je gubio u prvim satima i danima, a zatim sve sporije.\n\nPonavljanje u sve većim razmacima koristi baš taj oblik. Zato se i ovde sačuvane kartice vraćaju posle 2, 7, 21 i 60 dana.",
+   "source": "Herman Ebinghaus, O pamćenju, 1885",
+   "tags": [
+    "ponavljanje",
+    "pamćenje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Forgetting_curve"
+  },
+  "moz-zlatna-ribica": {
+   "topic": "mozak",
+   "title": "Nemaš pažnju zlatne ribice",
+   "body": "Često se tvrdi da je ljudska pažnja pala na osam sekundi, manje nego kod zlatne ribice. Kada je BBC 2017. tražio istraživanje iza te brojke, pouzdan izvor nije našao.\n\nPažnja zavisi od zadatka i okruženja. To je dobra vest: okruženje možeš da menjaš.",
+   "source": "BBC News, Busting the attention span myth, 2017",
+   "tags": [
+    "pažnja",
+    "mitovi"
+   ],
+   "added": "2026-12-30",
+   "url": "https://www.bbc.com/news/health-38896790"
+  },
+  "pri-beloglavi-sup": {
+   "topic": "priroda",
+   "title": "Povratak beloglavog supa",
+   "body": "Početkom devedesetih u Srbiji je ostalo tek petnaestak parova beloglavog supa. Društvo za zaštitu ptica navodilo je 2023. oko 130 parova, a klisura Uvca postala je najpoznatije utočište ove ogromne ptice.\n\nSup jede uginule životinje, pa mu pomažu hranilišta i čuvanje gnezda. Zaštita ne prestaje kad brojke porastu: mir na liticama i bezbedna hrana trebaju svake godine.",
+   "source": "N1 i Društvo za zaštitu i proučavanje ptica Srbije, decembar 2023.",
+   "url": "https://n1info.rs/vesti/populacija-beloglavog-supa-polako-se-oporavlja-potrebno-vise-hranilista/",
+   "tags": [
+    "Uvac",
+    "ptice",
+    "zaštita"
+   ],
+   "added": "2026-12-31"
+  },
+  "pri-cigra": {
+   "topic": "priroda",
+   "title": "Ptica koja živi u dva leta",
+   "body": "Polarna čigra se gnezdi na severu, a zatim odleti do Antarktika. Praćene ptice su prelazile prosečno oko 70.000 km godišnje, uz telo od stotinak grama.\n\nNe lete pravom linijom. Prate vetrove u velikim lukovima, jer je duži put ponekad lakši.",
+   "source": "C. Egevang i saradnici, PNAS, 2010",
+   "tags": [
+    "ptice",
+    "seobe"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Arctic_tern"
+  },
+  "pri-covecja-ribica": {
+   "topic": "priroda",
+   "title": "Čovečja ribica koja sedam godina nije mrdnula",
+   "body": "U pećini na istoku Bosne i Hercegovine istraživači su godinama obeležavali i ponovo nalazili čovečje ribice. Jedna je ostala praktično na istom mestu 2.569 dana. I ostale su se uglavnom vrlo malo pomerale.\n\nAutori to tumače štednjom energije u mraku s malo hrane, kod životinje koja može da živi oko sto godina. Podaci beleže gde je bila pri susretima, ne svaki pokret između njih.",
+   "source": "G. Balázs i saradnici, Journal of Zoology, 2020.",
+   "url": "https://en.wikipedia.org/wiki/Olm",
+   "tags": [
+    "kras",
+    "pećine",
+    "Balkan"
+   ],
+   "added": "2026-12-30"
+  },
+  "pri-dugozivac": {
+   "topic": "priroda",
+   "title": "Životinja koja ume da pritisne pauzu",
+   "body": "Dugoživci su dugi oko pola milimetra i žive i u običnoj mahovini. Kada se osuše, skupe se u „burence“ i skoro potpuno zaustave metabolizam.\n\nNeki su 2007. preživeli deset dana u otvorenom svemiru. Nisu nepobedivi: aktivni i u vodi, mnogo su osetljiviji. Snaga im je u mirovanju.",
+   "source": "K. I. Jenson i saradnici, Current Biology, 2008",
+   "tags": [
+    "ekstremofili",
+    "mirovanje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Tardigrade"
+  },
+  "pri-gljive": {
+   "topic": "priroda",
+   "title": "Da li drveće zaista razgovara?",
+   "body": "Gljive u tlu povezuju korenje i kroz njih mogu da prolaze hranljive materije. Odatle je nastala priča o drveću koje šalje poruke i hrani svoje potomke.\n\nPregled istraživanja iz 2023. pokazuje da su dokazi za to u pravim šumama slabiji nego što se tvrdi. Mreža postoji, a njenu ulogu tek treba razjasniti.",
+   "source": "J. Karst i saradnici, Nature Ecology & Evolution, 2023",
+   "tags": [
+    "gljive",
+    "skepsa"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Mycorrhizal_network"
+  },
+  "pri-hobotnica": {
+   "topic": "priroda",
+   "title": "Hobotnica misli i rukama",
+   "body": "Hobotnica ima oko 500 miliona neurona, a približno dve trećine su u kracima. Krak može da istražuje i hvata uz malo uputstava iz mozga.\n\nPoslednji zajednički predak nam je živeo pre više od pola milijarde godina. Složen um je, izgleda, nastao bar dva puta, na vrlo različite načine.",
+   "source": "Piter Godfri-Smit, Other Minds, 2016",
+   "tags": [
+    "životinje",
+    "inteligencija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Other_Minds:_The_Octopus,_the_Sea,_and_the_Deep_Origins_of_Consciousness"
+  },
+  "pri-pando": {
+   "topic": "priroda",
+   "title": "Šuma koja je jedno drvo",
+   "body": "Pando u Juti izgleda kao šuma jasika, a svih oko 47.000 stabala ima isti genetski zapis i zajednički koren. Zauzima oko 43 hektara.\n\nPojedinačno stablo živi stotinak godina, a celina hiljadama. Ono što vidiš kao mnoštvo ponekad je jedno biće.",
+   "source": "Pando, Populus tremuloides, Juta, SAD",
+   "tags": [
+    "drveće",
+    "klonovi"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Pando_(tree)"
+  },
+  "pri-vrane": {
+   "topic": "priroda",
+   "title": "Vrana pamti tvoje lice",
+   "body": "Istraživači u Sijetlu su hvatali vrane noseći određenu masku. Ptice su kasnije grajale na svakoga ko je nosi, i godinama posle toga. Neutralnu masku su uglavnom ignorisale.\n\nReagovale su i vrane koje nisu bile uhvaćene, što ukazuje da se upozorenje širi učenjem od drugih.",
+   "source": "J. Marzluf i saradnici, Animal Behaviour, 2010",
+   "tags": [
+    "ptice",
+    "pamćenje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+  },
+  "sf-capek-robot": {
+   "topic": "scifi",
+   "title": "Reč „robot“ rođena je u pozorištu",
+   "body": "U drami R.U.R. veštački radnici nisu od metala, već od organske materije. Reč za njih Karelu Čapeku predložio je brat Jozef. Potiče od češke reči robota, prinudnog rada kakav su kmetovi dugovali gospodaru.\n\nPriča o mašinama tako je počela kao priča o radu i o tome kome on pripada. Imaj to na umu kad slušaš današnje rasprave o automatizaciji.",
+   "source": "Karel Čapek, R.U.R., 1920.",
+   "url": "https://en.wikipedia.org/wiki/R.U.R.",
+   "tags": [
+    "roboti",
+    "Čapek",
+    "rad"
+   ],
+   "added": "2026-12-30"
+  },
+  "sf-covek-praznih-saka": {
+   "topic": "scifi",
+   "title": "Utopija kojoj treba održavanje",
+   "body": "Na Anaresu nema države ni vlasništva, ali ima suše, dosade i kolega koji koče tuđe ideje. Fizičar Ševek otkriva da i društvo bez zakona može da kažnjava, običajem i mišljenjem okoline.\n\nLe Gvin ne odbacuje utopiju. Pokazuje da sloboda nije stanje koje se jednom osvoji.",
+   "source": "Ursula Le Gvin, Čovek praznih šaka, 1974",
+   "tags": [
+    "utopija",
+    "društvo"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/The_Dispossessed"
+  },
+  "sf-dina": {
+   "topic": "scifi",
+   "title": "Dina upozorava na heroje",
+   "body": "Pol Atreid izgleda kao klasični izabrani junak. Herbert je, međutim, hteo da pokaže koliko je opasno kada narod preda sopstveni sud harizmatičnom vođi.\n\nDruga velika tema je ekologija: ko kontroliše jedan redak resurs i razume pustinju koja ga stvara, upravlja carstvom.",
+   "source": "Frenk Herbert, Dina, 1965",
+   "tags": [
+    "moć",
+    "ekologija"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Dune_(novel)"
+  },
+  "sf-leibovic": {
+   "topic": "scifi",
+   "title": "Monasi koji prepisuju nacrt koji ne razumeju",
+   "body": "U romanu „Kantikulum za Leibovica“, posle nuklearnog rata, monasi u pustinji čuvaju ostatke starog znanja. Mladi iskušenik mesecima ukrašava prepis tehničkog nacrta, iako nema pojma čemu uređaj služi.\n\nČuvanje zapisa i razumevanje nisu isto. Za koji dokument na svom disku možeš da kažeš da bi ga neko za sto godina umeo da upotrebi bez tebe?",
+   "source": "Volter Miler, A Canticle for Leibowitz, 1959.",
+   "url": "https://en.wikipedia.org/wiki/A_Canticle_for_Leibowitz",
+   "tags": [
+    "postapokalipsa",
+    "znanje"
+   ],
+   "added": "2026-12-31"
+  },
+  "sf-mracna-suma": {
+   "topic": "scifi",
+   "title": "Svemir kao mračna šuma",
+   "body": "Zašto je svemir tih? Liju Cisin nudi jeziv odgovor: svaka civilizacija želi da opstane, a tuđe namere ne može pouzdano da zna. Zato je najbezbednije ćutati i gađati prvi.\n\nTo je dilema bezbednosti razvučena na svetlosne godine: nepoverenje proizvodi nasilje i kada niko nije zao.",
+   "source": "Liju Cisin, Mračna šuma, 2008",
+   "tags": [
+    "Fermijev paradoks",
+    "teorija igara"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/The_Dark_Forest"
+  },
+  "sf-piknik": {
+   "topic": "scifi",
+   "title": "Možda smo samo mravi posle piknika",
+   "body": "Vanzemaljci su svratili i otišli. Ostale su zone pune opasnih i neshvatljivih predmeta. Jedan lik predlaže poređenje: izletnici su ostavili smeće pored puta, a mi smo životinje koje ga njuškaju.\n\nNajveći događaj u ljudskoj istoriji za drugu stranu možda nije bio ni vredan pomena.",
+   "source": "Arkadij i Boris Strugacki, Piknik pored puta, 1972",
+   "tags": [
+    "prvi kontakt",
+    "Stalker"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Roadside_Picnic"
+  },
+  "sf-slepovid": {
+   "topic": "scifi",
+   "title": "Inteligencija bez ikoga unutra",
+   "body": "Šta ako svest nije vrhunac inteligencije, nego skup dodatak? „Slepovid“ zamišlja bića koja rešavaju probleme bolje od nas, a ništa ne doživljavaju.\n\nPitanje je danas bliže nego kad je knjiga izašla: ako sistem odlično odgovara, šta nam to zaista govori o tome da li razume?",
+   "source": "Piter Vots, Blindsight, 2006",
+   "tags": [
+    "svest",
+    "AI"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Blindsight_(Watts_novel)"
+  },
+  "sf-solaris": {
+   "topic": "scifi",
+   "title": "Šta ako vanzemaljca nikada ne razumemo?",
+   "body": "U „Solarisu“ ljudi decenijama proučavaju okean koji prekriva planetu i možda misli. Napisali su cele biblioteke, a sporazuma nema.\n\nLem okreće uobičajenu priču o prvom kontaktu: problem nije u jeziku, već u tome što u svemiru tražimo ogledalo.",
+   "source": "Stanislav Lem, Solaris, 1961",
+   "tags": [
+    "prvi kontakt",
+    "saznanje"
+   ],
+   "added": "2026-12-30",
+   "url": "https://en.wikipedia.org/wiki/Solaris_(novel)"
+  },
+  "ume-27-sekundi": {
+   "topic": "umetnost",
+   "title": "Remek-delo dobije oko 27 sekundi",
+   "body": "Istraživači su u Metropoliten muzeju merili koliko posetioci gledaju poznate slike. Prosek je bio oko 27 sekundi, a mnogi su gledali i kraće.\n\nProbaj suprotno: izaberi jednu sliku i gledaj je pet minuta. Posle prvog minuta postane dosadno, a onda počneš da primećuješ stvari koje su sve vreme bile tu.",
+   "source": "J. Smith i L. Smith, Empirical Studies of the Arts, 2001",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5347319/",
+   "tags": [
+    "pažnja",
+    "muzeji"
+   ],
+   "added": "2026-12-30"
+  },
+  "ume-beli-andjeo": {
+   "topic": "umetnost",
+   "title": "Anđeo koji pokazuje prazninu",
+   "body": "Beli anđeo u Mileševi sedi na kamenu i rukom pokazuje prazan Hristov grob. Glavni događaj freske je ono čega nema.\n\nNaslikan je u 13. veku, a kasnije je bio prekriven drugom freskom i ponovo otkriven tek u 20. veku. Mirno lice i meko oblikovana odeća podsećaju koliko je slikarstvo tog doba bilo živo.",
+   "source": "Freska u manastiru Mileševa, 13. vek",
+   "url": "https://sr.wikipedia.org/sr-latn/Бели_анђео",
+   "tags": [
+    "Srbija",
+    "freske"
+   ],
+   "added": "2026-12-30"
+  },
+  "ume-fontana": {
+   "topic": "umetnost",
+   "title": "Pisoar koji je promenio pitanje",
+   "body": "Dišan je 1917. na izložbu u Njujorku prijavio običan pisoar potpisan sa „R. Mutt“. Izložba je obećala da prima sve, a ovo nije izložila.\n\nPitanje se tako pomerilo sa „da li je lepo“ na „ko odlučuje šta je umetnost“. Original je izgubljen; u muzejima su kasnije replike, što šalu čini još boljom.",
+   "source": "Marsel Dišan, Fontana, 1917",
+   "url": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+   "tags": [
+    "avangarda",
+    "definicije"
+   ],
+   "added": "2026-12-30"
+  },
+  "ume-kejdz-halberstat": {
+   "topic": "umetnost",
+   "title": "Orguljsko delo koje traje do 2640.",
+   "body": "U crkvi u nemačkom Halberštatu od 2001. svira kompozicija Džona Kejdža čiji naziv traži da se izvodi „što sporije“. Planirano je da traje 639 godina. Tonovi se menjaju dodavanjem i uklanjanjem svirala, a sledeća promena zakazana je za 5. oktobar 2027.\n\nDelo zavisi od ljudi koji još nisu rođeni. Muzika tu postaje nešto poput građenja katedrale.",
+   "source": "Džon Kejdž, Organ²/ASLSP; izvođenje u Halberštatu od 2001.",
+   "url": "https://www.classicfm.com/composers/cage/as-slow-a-possible-aslsp-germany-organ-chord-change/",
+   "tags": [
+    "muzika",
+    "vreme",
+    "Nemačka"
+   ],
+   "added": "2026-12-31"
+  },
+  "ume-ogledalo": {
+   "topic": "umetnost",
+   "title": "Pogledaj ogledalo iza njih",
+   "body": "Na Van Ajkovom portretu Arnolfinijevih u dnu sobe visi malo ispupčeno ogledalo. U njemu se par vidi s leđa, a na vratima stoje još dve osobe.\n\nIznad piše „Jan van Ajk je bio ovde, 1434“. Da li je to potpis, svedočenje ili šala, i danas se raspravlja. Detalj od nekoliko centimetara menja celu sliku.",
+   "source": "Jan van Ajk, Portret Arnolfinijevih, 1434",
+   "url": "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+   "tags": [
+    "detalji",
+    "Flandrija"
+   ],
+   "added": "2026-12-30"
+  },
+  "ume-talas": {
+   "topic": "umetnost",
+   "title": "Japanski talas, evropsko plavo",
+   "body": "Hokusaijev „Veliki talas“ mnogi doživljavaju kao samu suštinu Japana. A njegova snažna plava je pruska plava, sintetički pigment napravljen u Berlinu i uvezen u Japan.\n\nPogledaj i malu planinu u sredini: to je Fudži, tema cele serije. Talas je samo prolaznik koji je ukrao scenu.",
+   "source": "Kacušika Hokusai, Veliki talas kod Kanagave, oko 1831.",
+   "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+   "tags": [
+    "Japan",
+    "pigmenti"
+   ],
+   "added": "2026-12-30"
+  },
+  "ume-ultramarin": {
+   "topic": "umetnost",
+   "title": "Plava skuplja od zlata",
+   "body": "Prirodni ultramarin se pravio od lapis lazulija, stene koja je u Evropu vekovima stizala iz planina današnjeg Avganistana. Umeo je da košta koliko i zlato, pa je često čuvan za Bogorodičin plašt.\n\nVermer ga je stavljao čak i u senke i zidove, gde ga jedva primećuješ. Boja na slici ima svoje ležište i svoj trgovački put.",
+   "source": "Lapis lazuli iz Badahšana; Johanes Vermer, 17. vek",
+   "url": "https://en.wikipedia.org/wiki/Ultramarine",
+   "tags": [
+    "pigmenti",
+    "minerali"
+   ],
+   "added": "2026-12-30"
+  }
+ }
+}
